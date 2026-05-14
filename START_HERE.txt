@@ -1,0 +1,25 @@
+TopLive Agent Kit (2026-05 build)
+
+1. Read AGENTS.md.
+2. Read docs/HANDOFF_2026_05.md for a map of everything added since the
+   original kit (onboarding, scenarios, calls, etc.).
+3. Read docs/HANDOFF_INSTRUCTIONS.md for the boring infra notes.
+4. This is a static UI simulation: no backend, no real calls, no real payments.
+5. Run from the repo root:
+   python3 -m http.server 8765 --bind 127.0.0.1
+6. Open:
+   http://127.0.0.1:8765/
+   (root index.html redirects to #onboarding for first-launch flow)
+
+Useful direct deep-links:
+   http://127.0.0.1:8765/web/index.html#onboarding
+   http://127.0.0.1:8765/web/index.html#live
+   http://127.0.0.1:8765/web/index.html#explore
+   http://127.0.0.1:8765/web/index.html#connect
+   http://127.0.0.1:8765/web/index.html#chats
+
+Scenario switch lives under the phone canvas — toggles Organic vs Combat user
+flow. Tap "9:41" in the status bar to replay onboarding.
+
+This kit intentionally excludes raw iOS source code, source archives, Swift files,
+old preview screenshots, experimental prototypes, .git, and local temporary files.

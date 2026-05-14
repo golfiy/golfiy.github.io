@@ -1,0 +1,3807 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "status": "complete-from-ios-asset-catalog",
+  "description": "Web color tokens converted from iOS SwiftGen names and resolved from Colors.xcassets, with Figma-calibrated prototype-only layer colors appended. Use only these tokens in the web clone.",
+  "sourceTokenFile": "design/tokens/colors.ios.json",
+  "sourceFiles": [
+    "design/assets/reference/Colors.swift",
+    "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets"
+  ],
+  "totalTokens": 291,
+  "cssVariablePrefix": "--tl-color-",
+  "valueFormat": "hex-or-rgba",
+  "colors": [
+    {
+      "group": "Colors",
+      "token": "additionalBarcelona10",
+      "assetName": "additionalBarcelona10",
+      "cssVariable": "--tl-color-colors-additional-barcelona10",
+      "value": "#FEFBE1",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#FEFBE1",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalBarcelona10.colorset/Contents.json",
+      "modes": {
+        "universal": "#FEFBE1"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalBarcelona100",
+      "assetName": "additionalBarcelona100",
+      "cssVariable": "--tl-color-colors-additional-barcelona100",
+      "value": "#FFE81C",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#FFE81C",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalBarcelona100.colorset/Contents.json",
+      "modes": {
+        "universal": "#FFE81C"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalDubai10",
+      "assetName": "additionalDubai10",
+      "cssVariable": "--tl-color-colors-additional-dubai10",
+      "value": "#FFF4E8",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#FFF4E8",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalDubai10.colorset/Contents.json",
+      "modes": {
+        "universal": "#FFF4E8"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalDubai100",
+      "assetName": "additionalDubai100",
+      "cssVariable": "--tl-color-colors-additional-dubai100",
+      "value": "#FCB664",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#FCB664",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalDubai100.colorset/Contents.json",
+      "modes": {
+        "universal": "#FCB664"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalHague10",
+      "assetName": "additionalHague10",
+      "cssVariable": "--tl-color-colors-additional-hague10",
+      "value": "#EBF8EB",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#EBF8EB",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalHague10.colorset/Contents.json",
+      "modes": {
+        "universal": "#EBF8EB"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalHague100",
+      "assetName": "additionalHague100",
+      "cssVariable": "--tl-color-colors-additional-hague100",
+      "value": "#29CCA3",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#29CCA3",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalHague100.colorset/Contents.json",
+      "modes": {
+        "universal": "#29CCA3"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalIstanbul10",
+      "assetName": "additionalIstanbul10",
+      "cssVariable": "--tl-color-colors-additional-istanbul10",
+      "value": "#DCFFF5",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#DCFFF5",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalIstanbul10.colorset/Contents.json",
+      "modes": {
+        "universal": "#DCFFF5"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalIstanbul100",
+      "assetName": "additionalIstanbul100",
+      "cssVariable": "--tl-color-colors-additional-istanbul100",
+      "value": "#2AD8A5",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#2AD8A5",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalIstanbul100.colorset/Contents.json",
+      "modes": {
+        "universal": "#2AD8A5"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalLaPalma10",
+      "assetName": "additionalLaPalma10",
+      "cssVariable": "--tl-color-colors-additional-la-palma10",
+      "value": "#E6F5FC",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#E6F5FC",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalLaPalma10.colorset/Contents.json",
+      "modes": {
+        "universal": "#E6F5FC"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalLaPalma100",
+      "assetName": "additionalLaPalma100",
+      "cssVariable": "--tl-color-colors-additional-la-palma100",
+      "value": "#57C0ED",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#57C0ED",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalLaPalma100.colorset/Contents.json",
+      "modes": {
+        "universal": "#57C0ED"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalMaldives10",
+      "assetName": "additionalMaldives10",
+      "cssVariable": "--tl-color-colors-additional-maldives10",
+      "value": "#E7F8F7",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#E7F8F7",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalMaldives10.colorset/Contents.json",
+      "modes": {
+        "universal": "#E7F8F7"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalMaldives100",
+      "assetName": "additionalMaldives100",
+      "cssVariable": "--tl-color-colors-additional-maldives100",
+      "value": "#00A49C",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#00A49C",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalMaldives100.colorset/Contents.json",
+      "modes": {
+        "universal": "#00A49C"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalNice10",
+      "assetName": "additionalNice10",
+      "cssVariable": "--tl-color-colors-additional-nice10",
+      "value": "#E4F8F8",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#E4F8F8",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalNice10.colorset/Contents.json",
+      "modes": {
+        "universal": "#E4F8F8"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalNice100",
+      "assetName": "additionalNice100",
+      "cssVariable": "--tl-color-colors-additional-nice100",
+      "value": "#4BD3D3",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#4BD3D3",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalNice100.colorset/Contents.json",
+      "modes": {
+        "universal": "#4BD3D3"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalParis10",
+      "assetName": "additionalParis10",
+      "cssVariable": "--tl-color-colors-additional-paris10",
+      "value": "#F0F0FE",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#F0F0FE",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalParis10.colorset/Contents.json",
+      "modes": {
+        "universal": "#F0F0FE"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalParis100",
+      "assetName": "additionalParis100",
+      "cssVariable": "--tl-color-colors-additional-paris100",
+      "value": "#8888FF",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#8888FF",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalParis100.colorset/Contents.json",
+      "modes": {
+        "universal": "#8888FF"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalPorto10",
+      "assetName": "additionalPorto10",
+      "cssVariable": "--tl-color-colors-additional-porto10",
+      "value": "#FFF1EB",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#FFF1EB",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalPorto10.colorset/Contents.json",
+      "modes": {
+        "universal": "#FFF1EB"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalPorto100",
+      "assetName": "additionalPorto100",
+      "cssVariable": "--tl-color-colors-additional-porto100",
+      "value": "#FEA17A",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#FEA17A",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalPorto100.colorset/Contents.json",
+      "modes": {
+        "universal": "#FEA17A"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalReykjavik10",
+      "assetName": "additionalReykjavik10",
+      "cssVariable": "--tl-color-colors-additional-reykjavik10",
+      "value": "#F2F8E7",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#F2F8E7",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalReykjavik10.colorset/Contents.json",
+      "modes": {
+        "universal": "#F2F8E7"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalReykjavik100",
+      "assetName": "additionalReykjavik100",
+      "cssVariable": "--tl-color-colors-additional-reykjavik100",
+      "value": "#AAD05F",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#AAD05F",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalReykjavik100.colorset/Contents.json",
+      "modes": {
+        "universal": "#AAD05F"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalSeoul10",
+      "assetName": "additionalSeoul10",
+      "cssVariable": "--tl-color-colors-additional-seoul10",
+      "value": "#F5EFFE",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#F5EFFE",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalSeoul10.colorset/Contents.json",
+      "modes": {
+        "universal": "#F5EFFE"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalSeoul100",
+      "assetName": "additionalSeoul100",
+      "cssVariable": "--tl-color-colors-additional-seoul100",
+      "value": "#A868FF",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#A868FF",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalSeoul100.colorset/Contents.json",
+      "modes": {
+        "universal": "#A868FF"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalTallin10",
+      "assetName": "additionalTallin10",
+      "cssVariable": "--tl-color-colors-additional-tallin10",
+      "value": "#ECF1FF",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#ECF1FF",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalTallin10.colorset/Contents.json",
+      "modes": {
+        "universal": "#ECF1FF"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalTallin100",
+      "assetName": "additionalTallin100",
+      "cssVariable": "--tl-color-colors-additional-tallin100",
+      "value": "#5F8BFE",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#5F8BFE",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalTallin100.colorset/Contents.json",
+      "modes": {
+        "universal": "#5F8BFE"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalTallin40",
+      "assetName": "additionalTallin40",
+      "cssVariable": "--tl-color-colors-additional-tallin40",
+      "value": "#C1D4F0",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#C1D4F0",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalTallin40.colorset/Contents.json",
+      "modes": {
+        "universal": "#C1D4F0"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalTokyo10",
+      "assetName": "additionalTokyo10",
+      "cssVariable": "--tl-color-colors-additional-tokyo10",
+      "value": "#FAEFFA",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#FAEFFA",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalTokyo10.colorset/Contents.json",
+      "modes": {
+        "universal": "#FAEFFA"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalTokyo100",
+      "assetName": "additionalTokyo100",
+      "cssVariable": "--tl-color-colors-additional-tokyo100",
+      "value": "#EB89EB",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#EB89EB",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalTokyo100.colorset/Contents.json",
+      "modes": {
+        "universal": "#EB89EB"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "alpha12",
+      "assetName": "alpha12",
+      "cssVariable": "--tl-color-colors-alpha12",
+      "value": "rgba(25, 25, 38, 0.12)",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "rgba(25, 25, 38, 0.12)",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/alpha12.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(25, 25, 38, 0.12)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "alpha12Inverted",
+      "assetName": "alpha12Inverted",
+      "cssVariable": "--tl-color-colors-alpha12-inverted",
+      "value": "rgba(255, 255, 255, 0.12)",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "rgba(255, 255, 255, 0.12)",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/alpha12Inverted.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.12)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "alpha32",
+      "assetName": "alpha32",
+      "cssVariable": "--tl-color-colors-alpha32",
+      "value": "rgba(35, 35, 41, 0.32)",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "rgba(35, 35, 41, 0.32)",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/alpha32.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(35, 35, 41, 0.32)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "alpha32Inverted",
+      "assetName": "alpha32Inverted",
+      "cssVariable": "--tl-color-colors-alpha32-inverted",
+      "value": "rgba(255, 255, 255, 0.32)",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "rgba(255, 255, 255, 0.32)",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/alpha32Inverted.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.32)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "alpha4",
+      "assetName": "alpha4",
+      "cssVariable": "--tl-color-colors-alpha4",
+      "value": "rgba(25, 25, 38, 0.04)",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "rgba(25, 25, 38, 0.04)",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/alpha4.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(25, 25, 38, 0.04)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "alpha48",
+      "assetName": "alpha48",
+      "cssVariable": "--tl-color-colors-alpha48",
+      "value": "rgba(35, 35, 41, 0.48)",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "rgba(35, 35, 41, 0.48)",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/alpha48.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(35, 35, 41, 0.48)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "alpha48Inverted",
+      "assetName": "alpha48Inverted",
+      "cssVariable": "--tl-color-colors-alpha48-inverted",
+      "value": "rgba(255, 255, 255, 0.48)",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "rgba(255, 255, 255, 0.48)",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/alpha48Inverted.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.48)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "alpha4Inverted",
+      "assetName": "alpha4Inverted",
+      "cssVariable": "--tl-color-colors-alpha4-inverted",
+      "value": "rgba(255, 255, 255, 0.04)",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "rgba(255, 255, 255, 0.04)",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/alpha4Inverted.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.04)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "alpha64",
+      "assetName": "alpha64",
+      "cssVariable": "--tl-color-colors-alpha64",
+      "value": "rgba(33, 33, 42, 0.64)",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "rgba(33, 33, 42, 0.64)",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/alpha64.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(33, 33, 42, 0.64)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "alpha64Inverted",
+      "assetName": "alpha64Inverted",
+      "cssVariable": "--tl-color-colors-alpha64-inverted",
+      "value": "rgba(255, 255, 255, 0.64)",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "rgba(255, 255, 255, 0.64)",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/alpha64Inverted.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.64)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "alpha80",
+      "assetName": "alpha80",
+      "cssVariable": "--tl-color-colors-alpha80",
+      "value": "rgba(35, 35, 41, 0.8)",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "rgba(35, 35, 41, 0.8)",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/alpha80.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(35, 35, 41, 0.8)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "alpha80Inverted",
+      "assetName": "alpha80Inverted",
+      "cssVariable": "--tl-color-colors-alpha80-inverted",
+      "value": "rgba(255, 255, 255, 0.8)",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "rgba(255, 255, 255, 0.8)",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/alpha80Inverted.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.8)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "alpha92",
+      "assetName": "alpha92",
+      "cssVariable": "--tl-color-colors-alpha92",
+      "value": "rgba(28, 28, 33, 0.92)",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "rgba(28, 28, 33, 0.92)",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/alpha92.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(28, 28, 33, 0.92)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "alpha92Inverted",
+      "assetName": "alpha92Inverted",
+      "cssVariable": "--tl-color-colors-alpha92-inverted",
+      "value": "rgba(255, 255, 255, 0.92)",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "rgba(255, 255, 255, 0.92)",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/alpha92Inverted.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.92)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "backgrounds100",
+      "assetName": "backgrounds100",
+      "cssVariable": "--tl-color-colors-backgrounds100",
+      "value": "#FFFFFF",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#FFFFFF",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/backgrounds100.colorset/Contents.json",
+      "modes": {
+        "universal": "#FFFFFF"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "backgrounds100Inverted",
+      "assetName": "backgrounds100Inverted",
+      "cssVariable": "--tl-color-colors-backgrounds100-inverted",
+      "value": "#17191B",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#17191B",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/backgrounds100Inverted.colorset/Contents.json",
+      "modes": {
+        "universal": "#17191B"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "backgrounds60",
+      "assetName": "backgrounds60",
+      "cssVariable": "--tl-color-colors-backgrounds60",
+      "value": "#F3F3F3",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#F3F3F3",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/backgrounds60.colorset/Contents.json",
+      "modes": {
+        "universal": "#F3F3F3"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "backgrounds80",
+      "assetName": "backgrounds80",
+      "cssVariable": "--tl-color-colors-backgrounds80",
+      "value": "#F7F7F8",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#F7F7F8",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/backgrounds80.colorset/Contents.json",
+      "modes": {
+        "universal": "#F7F7F8"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "backgrounds80Inverted",
+      "assetName": "backgrounds80Inverted",
+      "cssVariable": "--tl-color-colors-backgrounds80-inverted",
+      "value": "#1D1F21",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#1D1F21",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/backgrounds80Inverted.colorset/Contents.json",
+      "modes": {
+        "universal": "#1D1F21"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "brandsTlPrimaryNew",
+      "assetName": "brandsTlPrimaryNew",
+      "cssVariable": "--tl-color-colors-brands-tl-primary-new",
+      "value": "#6445ED",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#6445ED",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/brandsTlPrimaryNew.colorset/Contents.json",
+      "modes": {
+        "universal": "#6445ED"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "brandsTlPrimaryVariantNew",
+      "assetName": "brandsTlPrimaryVariantNew",
+      "cssVariable": "--tl-color-colors-brands-tl-primary-variant-new",
+      "value": "#4B2CC9",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#4B2CC9",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/brandsTlPrimaryVariantNew.colorset/Contents.json",
+      "modes": {
+        "universal": "#4B2CC9"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "brandsTlQuaternary",
+      "assetName": "brandsTlQuaternary",
+      "cssVariable": "--tl-color-colors-brands-tl-quaternary",
+      "value": "#FAE8BF",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#FAE8BF",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/brandsTlQuaternary.colorset/Contents.json",
+      "modes": {
+        "universal": "#FAE8BF"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "brandsTlTertiary",
+      "assetName": "brandsTlTertiary",
+      "cssVariable": "--tl-color-colors-brands-tl-tertiary",
+      "value": "#4777EE",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#4777EE",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/brandsTlTertiary.colorset/Contents.json",
+      "modes": {
+        "universal": "#4777EE"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "brandsTlTertiaryVariant",
+      "assetName": "brandsTlTertiaryVariant",
+      "cssVariable": "--tl-color-colors-brands-tl-tertiary-variant",
+      "value": "#111056",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#111056",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/brandsTlTertiaryVariant.colorset/Contents.json",
+      "modes": {
+        "universal": "#111056"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "content100",
+      "assetName": "content100",
+      "cssVariable": "--tl-color-colors-content100",
+      "value": "#111212",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#111212",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/content100.colorset/Contents.json",
+      "modes": {
+        "universal": "#111212"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "content100Inverted",
+      "assetName": "content100Inverted",
+      "cssVariable": "--tl-color-colors-content100-inverted",
+      "value": "#FFFFFF",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#FFFFFF",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/content100Inverted.colorset/Contents.json",
+      "modes": {
+        "universal": "#FFFFFF"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "content40",
+      "assetName": "content40",
+      "cssVariable": "--tl-color-colors-content40",
+      "value": "#A1A2A5",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#A1A2A5",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/content40.colorset/Contents.json",
+      "modes": {
+        "universal": "#A1A2A5"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "content80",
+      "assetName": "content80",
+      "cssVariable": "--tl-color-colors-content80",
+      "value": "#5F5F62",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#5F5F62",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/content80.colorset/Contents.json",
+      "modes": {
+        "universal": "#5F5F62"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "content80Inverted",
+      "assetName": "content80Inverted",
+      "cssVariable": "--tl-color-colors-content80-inverted",
+      "value": "rgba(255, 255, 255, 0.8)",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "rgba(255, 255, 255, 0.8)",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/content80Inverted.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.8)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "content90",
+      "assetName": "content90",
+      "cssVariable": "--tl-color-colors-content90",
+      "value": "#353538",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#353538",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/content90.colorset/Contents.json",
+      "modes": {
+        "universal": "#353538"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsBackgroundsBottom",
+      "assetName": "gradientsBackgroundsBottom",
+      "cssVariable": "--tl-color-colors-gradients-backgrounds-bottom",
+      "value": "rgba(0, 0, 0, 0.01)",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "rgba(0, 0, 0, 0.01)",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsBackgroundsBottom.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(0, 0, 0, 0.01)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsBackgroundsBurqa1",
+      "assetName": "gradientsBackgroundsBurqa1",
+      "cssVariable": "--tl-color-colors-gradients-backgrounds-burqa1",
+      "value": "rgba(0, 0, 0, 0.01)",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "rgba(0, 0, 0, 0.01)",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsBackgroundsBurqa1.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(0, 0, 0, 0.01)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsBackgroundsBurqa2",
+      "assetName": "gradientsBackgroundsBurqa2",
+      "cssVariable": "--tl-color-colors-gradients-backgrounds-burqa2",
+      "value": "rgba(0, 0, 0, 0.64)",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "rgba(0, 0, 0, 0.64)",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsBackgroundsBurqa2.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(0, 0, 0, 0.64)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsBackgroundsTop",
+      "assetName": "gradientsBackgroundsTop",
+      "cssVariable": "--tl-color-colors-gradients-backgrounds-top",
+      "value": "rgba(0, 0, 0, 0.64)",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "rgba(0, 0, 0, 0.64)",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsBackgroundsTop.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(0, 0, 0, 0.64)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsBrandsPrimary",
+      "assetName": "gradientsBrandsPrimary",
+      "cssVariable": "--tl-color-colors-gradients-brands-primary",
+      "value": "#5A31FF",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#5A31FF",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsBrandsPrimary.colorset/Contents.json",
+      "modes": {
+        "universal": "#5A31FF"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsBrandsSecondary",
+      "assetName": "gradientsBrandsSecondary",
+      "cssVariable": "--tl-color-colors-gradients-brands-secondary",
+      "value": "#BDC9F2",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#BDC9F2",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsBrandsSecondary.colorset/Contents.json",
+      "modes": {
+        "universal": "#BDC9F2"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsBrandsTl1",
+      "assetName": "gradientsBrandsTl1",
+      "cssVariable": "--tl-color-colors-gradients-brands-tl1",
+      "value": "#D95EF8",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#D95EF8",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsBrandsTl1.colorset/Contents.json",
+      "modes": {
+        "universal": "#D95EF8"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsBrandsTl2",
+      "assetName": "gradientsBrandsTl2",
+      "cssVariable": "--tl-color-colors-gradients-brands-tl2",
+      "value": "#F9FAFA",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#F9FAFA",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsBrandsTl2.colorset/Contents.json",
+      "modes": {
+        "universal": "#F9FAFA"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsBrandsTlPrimary",
+      "assetName": "gradientsBrandsTlPrimary",
+      "cssVariable": "--tl-color-colors-gradients-brands-tl-primary",
+      "value": "#893ED4",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#893ED4",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsBrandsTlPrimary.colorset/Contents.json",
+      "modes": {
+        "universal": "#893ED4"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsBrandsTlSecondary",
+      "assetName": "gradientsBrandsTlSecondary",
+      "cssVariable": "--tl-color-colors-gradients-brands-tl-secondary",
+      "value": "#C4CFF3",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#C4CFF3",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsBrandsTlSecondary.colorset/Contents.json",
+      "modes": {
+        "universal": "#C4CFF3"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsBrandsTlVariant1",
+      "assetName": "gradientsBrandsTlVariant1",
+      "cssVariable": "--tl-color-colors-gradients-brands-tl-variant1",
+      "value": "#4B2CC9",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#4B2CC9",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsBrandsTlVariant1.colorset/Contents.json",
+      "modes": {
+        "universal": "#4B2CC9"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsBrandsTlVariant2",
+      "assetName": "gradientsBrandsTlVariant2",
+      "cssVariable": "--tl-color-colors-gradients-brands-tl-variant2",
+      "value": "#887BD9",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#887BD9",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsBrandsTlVariant2.colorset/Contents.json",
+      "modes": {
+        "universal": "#887BD9"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsBarcelona",
+      "assetName": "gradientsTripsBarcelona",
+      "cssVariable": "--tl-color-colors-gradients-trips-barcelona",
+      "value": "#FDC829",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#FDC829",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsBarcelona.colorset/Contents.json",
+      "modes": {
+        "universal": "#FDC829"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsCalendula",
+      "assetName": "gradientsTripsCalendula",
+      "cssVariable": "--tl-color-colors-gradients-trips-calendula",
+      "value": "#F88745",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#F88745",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsCalendula.colorset/Contents.json",
+      "modes": {
+        "universal": "#F88745"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsCmc",
+      "assetName": "gradientsTripsCmc",
+      "cssVariable": "--tl-color-colors-gradients-trips-cmc",
+      "value": "#F43C5A",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#F43C5A",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsCmc.colorset/Contents.json",
+      "modes": {
+        "universal": "#F43C5A"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsDubai",
+      "assetName": "gradientsTripsDubai",
+      "cssVariable": "--tl-color-colors-gradients-trips-dubai",
+      "value": "#61E06E",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#61E06E",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsDubai.colorset/Contents.json",
+      "modes": {
+        "universal": "#61E06E"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsIstanbul",
+      "assetName": "gradientsTripsIstanbul",
+      "cssVariable": "--tl-color-colors-gradients-trips-istanbul",
+      "value": "#2AD8A5",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#2AD8A5",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsIstanbul.colorset/Contents.json",
+      "modes": {
+        "universal": "#2AD8A5"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsLapalma1",
+      "assetName": "gradientsTripsLapalma1",
+      "cssVariable": "--tl-color-colors-gradients-trips-lapalma1",
+      "value": "#57C0ED",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#57C0ED",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsLapalma1.colorset/Contents.json",
+      "modes": {
+        "universal": "#57C0ED"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsLapalma2",
+      "assetName": "gradientsTripsLapalma2",
+      "cssVariable": "--tl-color-colors-gradients-trips-lapalma2",
+      "value": "#038FE9",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#038FE9",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsLapalma2.colorset/Contents.json",
+      "modes": {
+        "universal": "#038FE9"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsNicce",
+      "assetName": "gradientsTripsNicce",
+      "cssVariable": "--tl-color-colors-gradients-trips-nicce",
+      "value": "#4BD3D3",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#4BD3D3",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsNicce.colorset/Contents.json",
+      "modes": {
+        "universal": "#4BD3D3"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsOldgood",
+      "assetName": "gradientsTripsOldgood",
+      "cssVariable": "--tl-color-colors-gradients-trips-oldgood",
+      "value": "#ED2979",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#ED2979",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsOldgood.colorset/Contents.json",
+      "modes": {
+        "universal": "#ED2979"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsPl",
+      "assetName": "gradientsTripsPl",
+      "cssVariable": "--tl-color-colors-gradients-trips-pl",
+      "value": "#F85EBA",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#F85EBA",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsPl.colorset/Contents.json",
+      "modes": {
+        "universal": "#F85EBA"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsPoppy",
+      "assetName": "gradientsTripsPoppy",
+      "cssVariable": "--tl-color-colors-gradients-trips-poppy",
+      "value": "#F27C7C",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#F27C7C",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsPoppy.colorset/Contents.json",
+      "modes": {
+        "universal": "#F27C7C"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsPorto",
+      "assetName": "gradientsTripsPorto",
+      "cssVariable": "--tl-color-colors-gradients-trips-porto",
+      "value": "#00974E",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#00974E",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsPorto.colorset/Contents.json",
+      "modes": {
+        "universal": "#00974E"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsSeoul1",
+      "assetName": "gradientsTripsSeoul1",
+      "cssVariable": "--tl-color-colors-gradients-trips-seoul1",
+      "value": "#A868FF",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#A868FF",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsSeoul1.colorset/Contents.json",
+      "modes": {
+        "universal": "#A868FF"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsSeoul2",
+      "assetName": "gradientsTripsSeoul2",
+      "cssVariable": "--tl-color-colors-gradients-trips-seoul2",
+      "value": "#A868FF",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#A868FF",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsSeoul2.colorset/Contents.json",
+      "modes": {
+        "universal": "#A868FF"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsTallin1",
+      "assetName": "gradientsTripsTallin1",
+      "cssVariable": "--tl-color-colors-gradients-trips-tallin1",
+      "value": "#5F8BFE",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#5F8BFE",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsTallin1.colorset/Contents.json",
+      "modes": {
+        "universal": "#5F8BFE"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsTallin2",
+      "assetName": "gradientsTripsTallin2",
+      "cssVariable": "--tl-color-colors-gradients-trips-tallin2",
+      "value": "#5F8BFE",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#5F8BFE",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsTallin2.colorset/Contents.json",
+      "modes": {
+        "universal": "#5F8BFE"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsTimes",
+      "assetName": "gradientsTripsTimes",
+      "cssVariable": "--tl-color-colors-gradients-trips-times",
+      "value": "#F9B84C",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#F9B84C",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsTimes.colorset/Contents.json",
+      "modes": {
+        "universal": "#F9B84C"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsX",
+      "assetName": "gradientsTripsX",
+      "cssVariable": "--tl-color-colors-gradients-trips-x",
+      "value": "#16BEAF",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#16BEAF",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsX.colorset/Contents.json",
+      "modes": {
+        "universal": "#16BEAF"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianCalendula10",
+      "assetName": "utilitarianCalendula10",
+      "cssVariable": "--tl-color-colors-utilitarian-calendula10",
+      "value": "#FEF3EC",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#FEF3EC",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianCalendula10.colorset/Contents.json",
+      "modes": {
+        "universal": "#FEF3EC"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianCalendula100",
+      "assetName": "utilitarianCalendula100",
+      "cssVariable": "--tl-color-colors-utilitarian-calendula100",
+      "value": "#FFA800",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#FFA800",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianCalendula100.colorset/Contents.json",
+      "modes": {
+        "universal": "#FFA800"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianCalendula120",
+      "assetName": "utilitarianCalendula120",
+      "cssVariable": "--tl-color-colors-utilitarian-calendula120",
+      "value": "#F05C08",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#F05C08",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianCalendula120.colorset/Contents.json",
+      "modes": {
+        "universal": "#F05C08"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianCalendula30",
+      "assetName": "utilitarianCalendula30",
+      "cssVariable": "--tl-color-colors-utilitarian-calendula30",
+      "value": "#FDDBC7",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#FDDBC7",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianCalendula30.colorset/Contents.json",
+      "modes": {
+        "universal": "#FDDBC7"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianCalendula60",
+      "assetName": "utilitarianCalendula60",
+      "cssVariable": "--tl-color-colors-utilitarian-calendula60",
+      "value": "#FAA473",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#FAA473",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianCalendula60.colorset/Contents.json",
+      "modes": {
+        "universal": "#FAA473"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianFreedom10",
+      "assetName": "utilitarianFreedom10",
+      "cssVariable": "--tl-color-colors-utilitarian-freedom10",
+      "value": "#E5FBEE",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#E5FBEE",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianFreedom10.colorset/Contents.json",
+      "modes": {
+        "universal": "#E5FBEE"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianFreedom100",
+      "assetName": "utilitarianFreedom100",
+      "cssVariable": "--tl-color-colors-utilitarian-freedom100",
+      "value": "#66E59B",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#66E59B",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianFreedom100.colorset/Contents.json",
+      "modes": {
+        "universal": "#66E59B"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianFreedom110",
+      "assetName": "utilitarianFreedom110",
+      "cssVariable": "--tl-color-colors-utilitarian-freedom110",
+      "value": "#39D769",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#39D769",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianFreedom110.colorset/Contents.json",
+      "modes": {
+        "universal": "#39D769"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianFreedom115",
+      "assetName": "utilitarianFreedom115",
+      "cssVariable": "--tl-color-colors-utilitarian-freedom115",
+      "value": "#36CD5A",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#36CD5A",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianFreedom115.colorset/Contents.json",
+      "modes": {
+        "universal": "#36CD5A"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianFreedom120",
+      "assetName": "utilitarianFreedom120",
+      "cssVariable": "--tl-color-colors-utilitarian-freedom120",
+      "value": "#27AE60",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#27AE60",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianFreedom120.colorset/Contents.json",
+      "modes": {
+        "universal": "#27AE60"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianFreedom30",
+      "assetName": "utilitarianFreedom30",
+      "cssVariable": "--tl-color-colors-utilitarian-freedom30",
+      "value": "#CCF6DE",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#CCF6DE",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianFreedom30.colorset/Contents.json",
+      "modes": {
+        "universal": "#CCF6DE"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianFreedom60",
+      "assetName": "utilitarianFreedom60",
+      "cssVariable": "--tl-color-colors-utilitarian-freedom60",
+      "value": "#99EDBD",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#99EDBD",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianFreedom60.colorset/Contents.json",
+      "modes": {
+        "universal": "#99EDBD"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianPoppy10",
+      "assetName": "utilitarianPoppy10",
+      "cssVariable": "--tl-color-colors-utilitarian-poppy10",
+      "value": "#FDEEEE",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#FDEEEE",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianPoppy10.colorset/Contents.json",
+      "modes": {
+        "universal": "#FDEEEE"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianPoppy100",
+      "assetName": "utilitarianPoppy100",
+      "cssVariable": "--tl-color-colors-utilitarian-poppy100",
+      "value": "#EE5050",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#EE5050",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianPoppy100.colorset/Contents.json",
+      "modes": {
+        "universal": "#EE5050"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianPoppy110",
+      "assetName": "utilitarianPoppy110",
+      "cssVariable": "--tl-color-colors-utilitarian-poppy110",
+      "value": "#F93656",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#F93656",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianPoppy110.colorset/Contents.json",
+      "modes": {
+        "universal": "#F93656"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianPoppy120",
+      "assetName": "utilitarianPoppy120",
+      "cssVariable": "--tl-color-colors-utilitarian-poppy120",
+      "value": "#ED2121",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#ED2121",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianPoppy120.colorset/Contents.json",
+      "modes": {
+        "universal": "#ED2121"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianPoppy30",
+      "assetName": "utilitarianPoppy30",
+      "cssVariable": "--tl-color-colors-utilitarian-poppy30",
+      "value": "#FACECE",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#FACECE",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianPoppy30.colorset/Contents.json",
+      "modes": {
+        "universal": "#FACECE"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianPoppy60",
+      "assetName": "utilitarianPoppy60",
+      "cssVariable": "--tl-color-colors-utilitarian-poppy60",
+      "value": "#F27C7C",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#F27C7C",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianPoppy60.colorset/Contents.json",
+      "modes": {
+        "universal": "#F27C7C"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "vipBronze",
+      "assetName": "vipBronze",
+      "cssVariable": "--tl-color-colors-vip-bronze",
+      "value": "#FEB979",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#FEB979",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/vipBronze.colorset/Contents.json",
+      "modes": {
+        "universal": "#FEB979"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "vipGold",
+      "assetName": "vipGold",
+      "cssVariable": "--tl-color-colors-vip-gold",
+      "value": "#FECD00",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#FECD00",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/vipGold.colorset/Contents.json",
+      "modes": {
+        "universal": "#FECD00"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "vipSilver",
+      "assetName": "vipSilver",
+      "cssVariable": "--tl-color-colors-vip-silver",
+      "value": "#D9D9D9",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#D9D9D9",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/vipSilver.colorset/Contents.json",
+      "modes": {
+        "universal": "#D9D9D9"
+      }
+    },
+    {
+      "group": "Social",
+      "token": "apple",
+      "assetName": "apple",
+      "cssVariable": "--tl-color-social-apple",
+      "value": "#13191F",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#13191F",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Social/apple.colorset/Contents.json",
+      "modes": {
+        "universal": "#13191F"
+      }
+    },
+    {
+      "group": "Social",
+      "token": "facebook",
+      "assetName": "facebook",
+      "cssVariable": "--tl-color-social-facebook",
+      "value": "#4267B2",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#4267B2",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Social/facebook.colorset/Contents.json",
+      "modes": {
+        "universal": "#4267B2"
+      }
+    },
+    {
+      "group": "Social",
+      "token": "google",
+      "assetName": "google",
+      "cssVariable": "--tl-color-social-google",
+      "value": "#F1F2F5",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#F1F2F5",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Social/google.colorset/Contents.json",
+      "modes": {
+        "universal": "#F1F2F5"
+      }
+    },
+    {
+      "group": "Social",
+      "token": "snapchat",
+      "assetName": "snapchat",
+      "cssVariable": "--tl-color-social-snapchat",
+      "value": "#FEFC00",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#FEFC00",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Social/snapchat.colorset/Contents.json",
+      "modes": {
+        "universal": "#FEFC00"
+      }
+    },
+    {
+      "group": "Accent",
+      "token": "accentCalls",
+      "assetName": "accent_calls",
+      "cssVariable": "--tl-color-accent-accent-calls",
+      "value": "#2BC14E",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#2BC14E",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/accent/accent_calls.colorset/Contents.json",
+      "modes": {
+        "universal": "#2BC14E"
+      }
+    },
+    {
+      "group": "Accent",
+      "token": "accentCoins",
+      "assetName": "accent_coins",
+      "cssVariable": "--tl-color-accent-accent-coins",
+      "value": "#2FC47F",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#2FC47F",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/accent/accent_coins.colorset/Contents.json",
+      "modes": {
+        "universal": "#2FC47F"
+      }
+    },
+    {
+      "group": "Accent",
+      "token": "accentPrim",
+      "assetName": "accent_prim",
+      "cssVariable": "--tl-color-accent-accent-prim",
+      "value": "#F84747",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#F84747",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/accent/accent_prim.colorset/Contents.json",
+      "modes": {
+        "universal": "#F84747"
+      }
+    },
+    {
+      "group": "Accent",
+      "token": "accentPrimAdditional",
+      "assetName": "accent_prim_additional",
+      "cssVariable": "--tl-color-accent-accent-prim-additional",
+      "value": "#FEEDED",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#FEEDED",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/accent/accent_prim_additional.colorset/Contents.json",
+      "modes": {
+        "universal": "#FEEDED"
+      }
+    },
+    {
+      "group": "Accent",
+      "token": "accentSale",
+      "assetName": "accent_sale",
+      "cssVariable": "--tl-color-accent-accent-sale",
+      "value": "#30D35A",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#30D35A",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/accent/accent_sale.colorset/Contents.json",
+      "modes": {
+        "universal": "#30D35A"
+      }
+    },
+    {
+      "group": "Accent",
+      "token": "accentSec",
+      "assetName": "accent_sec",
+      "cssVariable": "--tl-color-accent-accent-sec",
+      "value": "#7338C7",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#7338C7",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/accent/accent_sec.colorset/Contents.json",
+      "modes": {
+        "universal": "#7338C7"
+      }
+    },
+    {
+      "group": "Accent",
+      "token": "accentSecAdditional",
+      "assetName": "accent_sec_additional",
+      "cssVariable": "--tl-color-accent-accent-sec-additional",
+      "value": "#F3EEF8",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#F3EEF8",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/accent/accent_sec_additional.colorset/Contents.json",
+      "modes": {
+        "universal": "#F3EEF8"
+      }
+    },
+    {
+      "group": "Accent",
+      "token": "accentThird",
+      "assetName": "accent_third",
+      "cssVariable": "--tl-color-accent-accent-third",
+      "value": "#FF8753",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#FF8753",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/accent/accent_third.colorset/Contents.json",
+      "modes": {
+        "universal": "#FF8753"
+      }
+    },
+    {
+      "group": "Additional",
+      "token": "additionalChatMediaBkgrd",
+      "assetName": "additional_chat_media_bkgrd",
+      "cssVariable": "--tl-color-additional-additional-chat-media-bkgrd",
+      "value": "#131313",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#131313",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/additional/additional_chat_media_bkgrd.colorset/Contents.json",
+      "modes": {
+        "universal": "#131313"
+      }
+    },
+    {
+      "group": "Additional",
+      "token": "additionalChatRequest",
+      "assetName": "additional_chat_request",
+      "cssVariable": "--tl-color-additional-additional-chat-request",
+      "value": "#5A0AC7",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#5A0AC7",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/additional/additional_chat_request.colorset/Contents.json",
+      "modes": {
+        "universal": "#5A0AC7"
+      }
+    },
+    {
+      "group": "Additional",
+      "token": "additionalChatTime",
+      "assetName": "additional_chat_time",
+      "cssVariable": "--tl-color-additional-additional-chat-time",
+      "value": "#999EAD",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#999EAD",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/additional/additional_chat_time.colorset/Contents.json",
+      "modes": {
+        "universal": "#999EAD"
+      }
+    },
+    {
+      "group": "Additional",
+      "token": "additionalDivider",
+      "assetName": "additional_divider",
+      "cssVariable": "--tl-color-additional-additional-divider",
+      "value": "rgba(35, 32, 52, 0.16)",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "rgba(35, 32, 52, 0.16)",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/additional/additional_divider.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(35, 32, 52, 0.16)"
+      }
+    },
+    {
+      "group": "Additional",
+      "token": "additionalError",
+      "assetName": "additional_error",
+      "cssVariable": "--tl-color-additional-additional-error",
+      "value": "#FB0000",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#FB0000",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/additional/additional_error.colorset/Contents.json",
+      "modes": {
+        "universal": "#FB0000"
+      }
+    },
+    {
+      "group": "Additional",
+      "token": "additionalLightBox",
+      "assetName": "additional_light_box",
+      "cssVariable": "--tl-color-additional-additional-light-box",
+      "value": "rgba(26, 26, 26, 0.56)",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "rgba(26, 26, 26, 0.56)",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/additional/additional_light_box.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(26, 26, 26, 0.56)"
+      }
+    },
+    {
+      "group": "Additional",
+      "token": "additionalLightBoxWhite",
+      "assetName": "additional_light_box_white",
+      "cssVariable": "--tl-color-additional-additional-light-box-white",
+      "value": "rgba(255, 255, 255, 0.32)",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "rgba(255, 255, 255, 0.32)",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/additional/additional_light_box_white.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.32)"
+      }
+    },
+    {
+      "group": "Additional",
+      "token": "additionalTripsPlSeoul",
+      "assetName": "additional_trips_pl_seoul",
+      "cssVariable": "--tl-color-additional-additional-trips-pl-seoul",
+      "value": "#F85EBA",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#F85EBA",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/additional/additional_trips_pl_seoul.colorset/Contents.json",
+      "modes": {
+        "universal": "#F85EBA"
+      }
+    },
+    {
+      "group": "Background",
+      "token": "backgroundAlpha60",
+      "assetName": "background_alpha60",
+      "cssVariable": "--tl-color-background-background-alpha60",
+      "value": "rgba(0, 0, 0, 0.6)",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "rgba(0, 0, 0, 0.6)",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/background/background_alpha60.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(0, 0, 0, 0.6)"
+      }
+    },
+    {
+      "group": "Background",
+      "token": "backgroundButtonWithTransparency",
+      "assetName": "background_button_with_transparency",
+      "cssVariable": "--tl-color-background-background-button-with-transparency",
+      "value": "rgba(255, 255, 255, 0.88)",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "rgba(255, 255, 255, 0.88)",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/background/background_button_with_transparency.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.88)"
+      }
+    },
+    {
+      "group": "Background",
+      "token": "backgroundChatItem",
+      "assetName": "background_chat_item",
+      "cssVariable": "--tl-color-background-background-chat-item",
+      "value": "#FAFAFA",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#FAFAFA",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/background/background_chat_item.colorset/Contents.json",
+      "modes": {
+        "universal": "#FAFAFA"
+      }
+    },
+    {
+      "group": "Background",
+      "token": "backgroundMainWhite",
+      "assetName": "background_main_white",
+      "cssVariable": "--tl-color-background-background-main-white",
+      "value": "#FFFFFF",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#FFFFFF",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/background/background_main_white.colorset/Contents.json",
+      "modes": {
+        "universal": "#FFFFFF"
+      }
+    },
+    {
+      "group": "Background",
+      "token": "backgroundPurple",
+      "assetName": "background_purple",
+      "cssVariable": "--tl-color-background-background-purple",
+      "value": "#5C29A4",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#5C29A4",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/background/background_purple.colorset/Contents.json",
+      "modes": {
+        "universal": "#5C29A4"
+      }
+    },
+    {
+      "group": "Content",
+      "token": "content90",
+      "assetName": "content_90",
+      "cssVariable": "--tl-color-content-content90",
+      "value": "#33334C",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#33334C",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/content/content_90.colorset/Contents.json",
+      "modes": {
+        "universal": "#33334C"
+      }
+    },
+    {
+      "group": "Content",
+      "token": "contentBlack",
+      "assetName": "content_black",
+      "cssVariable": "--tl-color-content-content-black",
+      "value": "#1D1933",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#1D1933",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/content/content_black.colorset/Contents.json",
+      "modes": {
+        "universal": "#1D1933"
+      }
+    },
+    {
+      "group": "Content",
+      "token": "contentGray",
+      "assetName": "content_gray",
+      "cssVariable": "--tl-color-content-content-gray",
+      "value": "#ECECEC",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#ECECEC",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/content/content_gray.colorset/Contents.json",
+      "modes": {
+        "universal": "#ECECEC"
+      }
+    },
+    {
+      "group": "Content",
+      "token": "contentLight",
+      "assetName": "content_light",
+      "cssVariable": "--tl-color-content-content-light",
+      "value": "#FFFFFF",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#FFFFFF",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/content/content_light.colorset/Contents.json",
+      "modes": {
+        "universal": "#FFFFFF"
+      }
+    },
+    {
+      "group": "Content",
+      "token": "contentPrim",
+      "assetName": "content_prim",
+      "cssVariable": "--tl-color-content-content-prim",
+      "value": "#140A29",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#140A29",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/content/content_prim.colorset/Contents.json",
+      "modes": {
+        "universal": "#140A29"
+      }
+    },
+    {
+      "group": "Locker",
+      "token": "additionalDescription",
+      "assetName": "additional_description",
+      "cssVariable": "--tl-color-locker-additional-description",
+      "value": "#565B6B",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#565B6B",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/locker/additional_description.colorset/Contents.json",
+      "modes": {
+        "universal": "#565B6B"
+      }
+    },
+    {
+      "group": "Locker",
+      "token": "btnGradientEnd",
+      "assetName": "btn_gradient_end",
+      "cssVariable": "--tl-color-locker-btn-gradient-end",
+      "value": "#5A31FF",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#5A31FF",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/locker/btn_gradient_end.colorset/Contents.json",
+      "modes": {
+        "universal": "#5A31FF"
+      }
+    },
+    {
+      "group": "Locker",
+      "token": "btnGradientStart",
+      "assetName": "btn_gradient_start",
+      "cssVariable": "--tl-color-locker-btn-gradient-start",
+      "value": "#D95EF8",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#D95EF8",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/locker/btn_gradient_start.colorset/Contents.json",
+      "modes": {
+        "universal": "#D95EF8"
+      }
+    },
+    {
+      "group": "Locker",
+      "token": "titleGoodExample",
+      "assetName": "title_good_example",
+      "cssVariable": "--tl-color-locker-title-good-example",
+      "value": "#73E061",
+      "valueStatus": "resolved-from-xcassets",
+      "fallback": "#73E061",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/locker/title_good_example.colorset/Contents.json",
+      "modes": {
+        "universal": "#73E061"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaAlphaBase05",
+      "assetName": "figma-alpha-alpha-base-05",
+      "cssVariable": "--tl-color-figma-alpha-alpha-base-05",
+      "value": "rgba(25, 25, 38, 0.05)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(25, 25, 38, 0.05)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(25, 25, 38, 0.05)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaAlphaBase06",
+      "assetName": "figma-alpha-alpha-base-06",
+      "cssVariable": "--tl-color-figma-alpha-alpha-base-06",
+      "value": "rgba(25, 25, 38, 0.06)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(25, 25, 38, 0.06)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(25, 25, 38, 0.06)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaAlphaBase08",
+      "assetName": "figma-alpha-alpha-base-08",
+      "cssVariable": "--tl-color-figma-alpha-alpha-base-08",
+      "value": "rgba(25, 25, 38, 0.08)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(25, 25, 38, 0.08)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(25, 25, 38, 0.08)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaAlphaBase09",
+      "assetName": "figma-alpha-alpha-base-09",
+      "cssVariable": "--tl-color-figma-alpha-alpha-base-09",
+      "value": "rgba(25, 25, 38, 0.09)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(25, 25, 38, 0.09)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(25, 25, 38, 0.09)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaAlphaBase14",
+      "assetName": "figma-alpha-alpha-base-14",
+      "cssVariable": "--tl-color-figma-alpha-alpha-base-14",
+      "value": "rgba(25, 25, 38, 0.14)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(25, 25, 38, 0.14)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(25, 25, 38, 0.14)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaAlphaBase2",
+      "assetName": "figma-alpha-alpha-base-2",
+      "cssVariable": "--tl-color-figma-alpha-alpha-base-2",
+      "value": "rgba(25, 25, 38, 0.2)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(25, 25, 38, 0.2)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(25, 25, 38, 0.2)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaBlack000",
+      "assetName": "figma-alpha-black-000",
+      "cssVariable": "--tl-color-figma-alpha-black-000",
+      "value": "rgba(0, 0, 0, 0)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(0, 0, 0, 0)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaBlack02",
+      "assetName": "figma-alpha-black-02",
+      "cssVariable": "--tl-color-figma-alpha-black-02",
+      "value": "rgba(0, 0, 0, 0.02)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(0, 0, 0, 0.02)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(0, 0, 0, 0.02)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaBlack05",
+      "assetName": "figma-alpha-black-05",
+      "cssVariable": "--tl-color-figma-alpha-black-05",
+      "value": "rgba(0, 0, 0, 0.05)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(0, 0, 0, 0.05)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(0, 0, 0, 0.05)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaBlack16",
+      "assetName": "figma-alpha-black-16",
+      "cssVariable": "--tl-color-figma-alpha-black-16",
+      "value": "rgba(0, 0, 0, 0.16)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(0, 0, 0, 0.16)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(0, 0, 0, 0.16)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaBlack18",
+      "assetName": "figma-alpha-black-18",
+      "cssVariable": "--tl-color-figma-alpha-black-18",
+      "value": "rgba(0, 0, 0, 0.18)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(0, 0, 0, 0.18)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(0, 0, 0, 0.18)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaBlack2",
+      "assetName": "figma-alpha-black-2",
+      "cssVariable": "--tl-color-figma-alpha-black-2",
+      "value": "rgba(0, 0, 0, 0.2)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(0, 0, 0, 0.2)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(0, 0, 0, 0.2)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaBlack22",
+      "assetName": "figma-alpha-black-22",
+      "cssVariable": "--tl-color-figma-alpha-black-22",
+      "value": "rgba(0, 0, 0, 0.22)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(0, 0, 0, 0.22)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(0, 0, 0, 0.22)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaBlack24",
+      "assetName": "figma-alpha-black-24",
+      "cssVariable": "--tl-color-figma-alpha-black-24",
+      "value": "rgba(0, 0, 0, 0.24)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(0, 0, 0, 0.24)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(0, 0, 0, 0.24)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaBlack26",
+      "assetName": "figma-alpha-black-26",
+      "cssVariable": "--tl-color-figma-alpha-black-26",
+      "value": "rgba(0, 0, 0, 0.26)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(0, 0, 0, 0.26)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(0, 0, 0, 0.26)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaBlack28",
+      "assetName": "figma-alpha-black-28",
+      "cssVariable": "--tl-color-figma-alpha-black-28",
+      "value": "rgba(0, 0, 0, 0.28)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(0, 0, 0, 0.28)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(0, 0, 0, 0.28)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaBlack34",
+      "assetName": "figma-alpha-black-34",
+      "cssVariable": "--tl-color-figma-alpha-black-34",
+      "value": "rgba(0, 0, 0, 0.34)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(0, 0, 0, 0.34)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(0, 0, 0, 0.34)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaBlack38",
+      "assetName": "figma-alpha-black-38",
+      "cssVariable": "--tl-color-figma-alpha-black-38",
+      "value": "rgba(0, 0, 0, 0.38)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(0, 0, 0, 0.38)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(0, 0, 0, 0.38)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaBlack4",
+      "assetName": "figma-alpha-black-4",
+      "cssVariable": "--tl-color-figma-alpha-black-4",
+      "value": "rgba(0, 0, 0, 0.4)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(0, 0, 0, 0.4)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(0, 0, 0, 0.4)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaBlack52",
+      "assetName": "figma-alpha-black-52",
+      "cssVariable": "--tl-color-figma-alpha-black-52",
+      "value": "rgba(0, 0, 0, 0.52)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(0, 0, 0, 0.52)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(0, 0, 0, 0.52)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaBlack55",
+      "assetName": "figma-alpha-black-55",
+      "cssVariable": "--tl-color-figma-alpha-black-55",
+      "value": "rgba(0, 0, 0, 0.55)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(0, 0, 0, 0.55)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(0, 0, 0, 0.55)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaBrand1",
+      "assetName": "figma-alpha-brand-1",
+      "cssVariable": "--tl-color-figma-alpha-brand-1",
+      "value": "rgba(100, 69, 237, 0.1)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(100, 69, 237, 0.1)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(100, 69, 237, 0.1)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaBrand12",
+      "assetName": "figma-alpha-brand-12",
+      "cssVariable": "--tl-color-figma-alpha-brand-12",
+      "value": "rgba(100, 69, 237, 0.12)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(100, 69, 237, 0.12)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(100, 69, 237, 0.12)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaBrand24",
+      "assetName": "figma-alpha-brand-24",
+      "cssVariable": "--tl-color-figma-alpha-brand-24",
+      "value": "rgba(100, 69, 237, 0.24)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(100, 69, 237, 0.24)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(100, 69, 237, 0.24)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaBrandVariant34",
+      "assetName": "figma-alpha-brand-variant-34",
+      "cssVariable": "--tl-color-figma-alpha-brand-variant-34",
+      "value": "rgba(75, 44, 201, 0.34)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(75, 44, 201, 0.34)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(75, 44, 201, 0.34)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaBrandVariant72",
+      "assetName": "figma-alpha-brand-variant-72",
+      "cssVariable": "--tl-color-figma-alpha-brand-variant-72",
+      "value": "rgba(75, 44, 201, 0.72)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(75, 44, 201, 0.72)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(75, 44, 201, 0.72)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaContent100000",
+      "assetName": "figma-alpha-content100-000",
+      "cssVariable": "--tl-color-figma-alpha-content100-000",
+      "value": "rgba(17, 18, 18, 0)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(17, 18, 18, 0)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(17, 18, 18, 0)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaContent10012",
+      "assetName": "figma-alpha-content100-12",
+      "cssVariable": "--tl-color-figma-alpha-content100-12",
+      "value": "rgba(17, 18, 18, 0.12)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(17, 18, 18, 0.12)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(17, 18, 18, 0.12)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaContent10016",
+      "assetName": "figma-alpha-content100-16",
+      "cssVariable": "--tl-color-figma-alpha-content100-16",
+      "value": "rgba(17, 18, 18, 0.16)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(17, 18, 18, 0.16)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(17, 18, 18, 0.16)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaContent10018",
+      "assetName": "figma-alpha-content100-18",
+      "cssVariable": "--tl-color-figma-alpha-content100-18",
+      "value": "rgba(17, 18, 18, 0.18)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(17, 18, 18, 0.18)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(17, 18, 18, 0.18)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaContent1002",
+      "assetName": "figma-alpha-content100-2",
+      "cssVariable": "--tl-color-figma-alpha-content100-2",
+      "value": "rgba(17, 18, 18, 0.2)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(17, 18, 18, 0.2)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(17, 18, 18, 0.2)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaContent10024",
+      "assetName": "figma-alpha-content100-24",
+      "cssVariable": "--tl-color-figma-alpha-content100-24",
+      "value": "rgba(17, 18, 18, 0.24)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(17, 18, 18, 0.24)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(17, 18, 18, 0.24)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaContent10025",
+      "assetName": "figma-alpha-content100-25",
+      "cssVariable": "--tl-color-figma-alpha-content100-25",
+      "value": "rgba(17, 18, 18, 0.25)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(17, 18, 18, 0.25)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(17, 18, 18, 0.25)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaContent10032",
+      "assetName": "figma-alpha-content100-32",
+      "cssVariable": "--tl-color-figma-alpha-content100-32",
+      "value": "rgba(17, 18, 18, 0.32)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(17, 18, 18, 0.32)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(17, 18, 18, 0.32)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaContent10034",
+      "assetName": "figma-alpha-content100-34",
+      "cssVariable": "--tl-color-figma-alpha-content100-34",
+      "value": "rgba(17, 18, 18, 0.34)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(17, 18, 18, 0.34)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(17, 18, 18, 0.34)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaContent1004",
+      "assetName": "figma-alpha-content100-4",
+      "cssVariable": "--tl-color-figma-alpha-content100-4",
+      "value": "rgba(17, 18, 18, 0.4)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(17, 18, 18, 0.4)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(17, 18, 18, 0.4)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaDarkSheet000",
+      "assetName": "figma-alpha-dark-sheet-000",
+      "cssVariable": "--tl-color-figma-alpha-dark-sheet-000",
+      "value": "rgba(46, 46, 46, 0)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(46, 46, 46, 0)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(46, 46, 46, 0)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaDarkSheet6",
+      "assetName": "figma-alpha-dark-sheet-6",
+      "cssVariable": "--tl-color-figma-alpha-dark-sheet-6",
+      "value": "rgba(46, 46, 46, 0.6)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(46, 46, 46, 0.6)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(46, 46, 46, 0.6)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaDarkSheet9",
+      "assetName": "figma-alpha-dark-sheet-9",
+      "cssVariable": "--tl-color-figma-alpha-dark-sheet-9",
+      "value": "rgba(46, 46, 46, 0.9)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(46, 46, 46, 0.9)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(46, 46, 46, 0.9)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaR15G26B4706",
+      "assetName": "figma-alpha-r15-g26-b47-06",
+      "cssVariable": "--tl-color-figma-alpha-r15-g26-b47-06",
+      "value": "rgba(15, 26, 47, 0.06)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(15, 26, 47, 0.06)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(15, 26, 47, 0.06)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaR150G83B02",
+      "assetName": "figma-alpha-r150-g83-b0-2",
+      "cssVariable": "--tl-color-figma-alpha-r150-g83-b0-2",
+      "value": "rgba(150, 83, 0, 0.2)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(150, 83, 0, 0.2)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(150, 83, 0, 0.2)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaR16G17B1802",
+      "assetName": "figma-alpha-r16-g17-b18-02",
+      "cssVariable": "--tl-color-figma-alpha-r16-g17-b18-02",
+      "value": "rgba(16, 17, 18, 0.02)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(16, 17, 18, 0.02)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(16, 17, 18, 0.02)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaR16G17B1808",
+      "assetName": "figma-alpha-r16-g17-b18-08",
+      "cssVariable": "--tl-color-figma-alpha-r16-g17-b18-08",
+      "value": "rgba(16, 17, 18, 0.08)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(16, 17, 18, 0.08)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(16, 17, 18, 0.08)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaR16G17B1816",
+      "assetName": "figma-alpha-r16-g17-b18-16",
+      "cssVariable": "--tl-color-figma-alpha-r16-g17-b18-16",
+      "value": "rgba(16, 17, 18, 0.16)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(16, 17, 18, 0.16)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(16, 17, 18, 0.16)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaR16G17B1882",
+      "assetName": "figma-alpha-r16-g17-b18-82",
+      "cssVariable": "--tl-color-figma-alpha-r16-g17-b18-82",
+      "value": "rgba(16, 17, 18, 0.82)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(16, 17, 18, 0.82)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(16, 17, 18, 0.82)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaR160G72B024",
+      "assetName": "figma-alpha-r160-g72-b0-24",
+      "cssVariable": "--tl-color-figma-alpha-r160-g72-b0-24",
+      "value": "rgba(160, 72, 0, 0.24)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(160, 72, 0, 0.24)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(160, 72, 0, 0.24)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaR161G162B1655",
+      "assetName": "figma-alpha-r161-g162-b165-5",
+      "cssVariable": "--tl-color-figma-alpha-r161-g162-b165-5",
+      "value": "rgba(161, 162, 165, 0.5)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(161, 162, 165, 0.5)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(161, 162, 165, 0.5)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaR17G190B1573",
+      "assetName": "figma-alpha-r17-g190-b157-3",
+      "cssVariable": "--tl-color-figma-alpha-r17-g190-b157-3",
+      "value": "rgba(17, 190, 157, 0.3)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(17, 190, 157, 0.3)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(17, 190, 157, 0.3)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaR174G75B026",
+      "assetName": "figma-alpha-r174-g75-b0-26",
+      "cssVariable": "--tl-color-figma-alpha-r174-g75-b0-26",
+      "value": "rgba(174, 75, 0, 0.26)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(174, 75, 0, 0.26)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(174, 75, 0, 0.26)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaR25G17B651",
+      "assetName": "figma-alpha-r25-g17-b65-1",
+      "cssVariable": "--tl-color-figma-alpha-r25-g17-b65-1",
+      "value": "rgba(25, 17, 65, 0.1)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(25, 17, 65, 0.1)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(25, 17, 65, 0.1)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaR25G17B6518",
+      "assetName": "figma-alpha-r25-g17-b65-18",
+      "cssVariable": "--tl-color-figma-alpha-r25-g17-b65-18",
+      "value": "rgba(25, 17, 65, 0.18)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(25, 17, 65, 0.18)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(25, 17, 65, 0.18)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaR25G17B6522",
+      "assetName": "figma-alpha-r25-g17-b65-22",
+      "cssVariable": "--tl-color-figma-alpha-r25-g17-b65-22",
+      "value": "rgba(25, 17, 65, 0.22)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(25, 17, 65, 0.22)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(25, 17, 65, 0.22)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaR25G17B6524",
+      "assetName": "figma-alpha-r25-g17-b65-24",
+      "cssVariable": "--tl-color-figma-alpha-r25-g17-b65-24",
+      "value": "rgba(25, 17, 65, 0.24)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(25, 17, 65, 0.24)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(25, 17, 65, 0.24)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaR252G182B10016",
+      "assetName": "figma-alpha-r252-g182-b100-16",
+      "cssVariable": "--tl-color-figma-alpha-r252-g182-b100-16",
+      "value": "rgba(252, 182, 100, 0.16)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(252, 182, 100, 0.16)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(252, 182, 100, 0.16)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaR255G207B819",
+      "assetName": "figma-alpha-r255-g207-b81-9",
+      "cssVariable": "--tl-color-figma-alpha-r255-g207-b81-9",
+      "value": "rgba(255, 207, 81, 0.9)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(255, 207, 81, 0.9)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(255, 207, 81, 0.9)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaR255G64B10435",
+      "assetName": "figma-alpha-r255-g64-b104-35",
+      "cssVariable": "--tl-color-figma-alpha-r255-g64-b104-35",
+      "value": "rgba(255, 64, 104, 0.35)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(255, 64, 104, 0.35)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(255, 64, 104, 0.35)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaR27G70B15607",
+      "assetName": "figma-alpha-r27-g70-b156-07",
+      "cssVariable": "--tl-color-figma-alpha-r27-g70-b156-07",
+      "value": "rgba(27, 70, 156, 0.07)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(27, 70, 156, 0.07)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(27, 70, 156, 0.07)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaR32G20B12042",
+      "assetName": "figma-alpha-r32-g20-b120-42",
+      "cssVariable": "--tl-color-figma-alpha-r32-g20-b120-42",
+      "value": "rgba(32, 20, 120, 0.42)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(32, 20, 120, 0.42)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(32, 20, 120, 0.42)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaR33G33B423",
+      "assetName": "figma-alpha-r33-g33-b42-3",
+      "cssVariable": "--tl-color-figma-alpha-r33-g33-b42-3",
+      "value": "rgba(33, 33, 42, 0.3)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(33, 33, 42, 0.3)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(33, 33, 42, 0.3)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaR37G20B11238",
+      "assetName": "figma-alpha-r37-g20-b112-38",
+      "cssVariable": "--tl-color-figma-alpha-r37-g20-b112-38",
+      "value": "rgba(37, 20, 112, 0.38)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(37, 20, 112, 0.38)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(37, 20, 112, 0.38)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaR41G21B12924",
+      "assetName": "figma-alpha-r41-g21-b129-24",
+      "cssVariable": "--tl-color-figma-alpha-r41-g21-b129-24",
+      "value": "rgba(41, 21, 129, 0.24)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(41, 21, 129, 0.24)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(41, 21, 129, 0.24)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaR42G216B16528",
+      "assetName": "figma-alpha-r42-g216-b165-28",
+      "cssVariable": "--tl-color-figma-alpha-r42-g216-b165-28",
+      "value": "rgba(42, 216, 165, 0.28)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(42, 216, 165, 0.28)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(42, 216, 165, 0.28)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaR52G58B631",
+      "assetName": "figma-alpha-r52-g58-b63-1",
+      "cssVariable": "--tl-color-figma-alpha-r52-g58-b63-1",
+      "value": "rgba(52, 58, 63, 0.1)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(52, 58, 63, 0.1)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(52, 58, 63, 0.1)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaR7G8B1004",
+      "assetName": "figma-alpha-r7-g8-b10-04",
+      "cssVariable": "--tl-color-figma-alpha-r7-g8-b10-04",
+      "value": "rgba(7, 8, 10, 0.04)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(7, 8, 10, 0.04)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(7, 8, 10, 0.04)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaR7G8B1006",
+      "assetName": "figma-alpha-r7-g8-b10-06",
+      "cssVariable": "--tl-color-figma-alpha-r7-g8-b10-06",
+      "value": "rgba(7, 8, 10, 0.06)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(7, 8, 10, 0.06)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(7, 8, 10, 0.06)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaR74G38B18924",
+      "assetName": "figma-alpha-r74-g38-b189-24",
+      "cssVariable": "--tl-color-figma-alpha-r74-g38-b189-24",
+      "value": "rgba(74, 38, 189, 0.24)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(74, 38, 189, 0.24)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(74, 38, 189, 0.24)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaR86G45B20318",
+      "assetName": "figma-alpha-r86-g45-b203-18",
+      "cssVariable": "--tl-color-figma-alpha-r86-g45-b203-18",
+      "value": "rgba(86, 45, 203, 0.18)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(86, 45, 203, 0.18)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(86, 45, 203, 0.18)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaWhite06",
+      "assetName": "figma-alpha-white-06",
+      "cssVariable": "--tl-color-figma-alpha-white-06",
+      "value": "rgba(255, 255, 255, 0.06)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(255, 255, 255, 0.06)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.06)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaWhite075",
+      "assetName": "figma-alpha-white-075",
+      "cssVariable": "--tl-color-figma-alpha-white-075",
+      "value": "rgba(255, 255, 255, 0.075)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(255, 255, 255, 0.075)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.075)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaWhite08",
+      "assetName": "figma-alpha-white-08",
+      "cssVariable": "--tl-color-figma-alpha-white-08",
+      "value": "rgba(255, 255, 255, 0.08)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(255, 255, 255, 0.08)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.08)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaWhite11",
+      "assetName": "figma-alpha-white-11",
+      "cssVariable": "--tl-color-figma-alpha-white-11",
+      "value": "rgba(255, 255, 255, 0.11)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(255, 255, 255, 0.11)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.11)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaWhite13",
+      "assetName": "figma-alpha-white-13",
+      "cssVariable": "--tl-color-figma-alpha-white-13",
+      "value": "rgba(255, 255, 255, 0.13)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(255, 255, 255, 0.13)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.13)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaWhite14",
+      "assetName": "figma-alpha-white-14",
+      "cssVariable": "--tl-color-figma-alpha-white-14",
+      "value": "rgba(255, 255, 255, 0.14)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(255, 255, 255, 0.14)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.14)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaWhite16",
+      "assetName": "figma-alpha-white-16",
+      "cssVariable": "--tl-color-figma-alpha-white-16",
+      "value": "rgba(255, 255, 255, 0.16)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(255, 255, 255, 0.16)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.16)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaWhite17",
+      "assetName": "figma-alpha-white-17",
+      "cssVariable": "--tl-color-figma-alpha-white-17",
+      "value": "rgba(255, 255, 255, 0.17)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(255, 255, 255, 0.17)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.17)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaWhite18",
+      "assetName": "figma-alpha-white-18",
+      "cssVariable": "--tl-color-figma-alpha-white-18",
+      "value": "rgba(255, 255, 255, 0.18)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(255, 255, 255, 0.18)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.18)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaWhite2",
+      "assetName": "figma-alpha-white-2",
+      "cssVariable": "--tl-color-figma-alpha-white-2",
+      "value": "rgba(255, 255, 255, 0.2)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(255, 255, 255, 0.2)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.2)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaWhite22",
+      "assetName": "figma-alpha-white-22",
+      "cssVariable": "--tl-color-figma-alpha-white-22",
+      "value": "rgba(255, 255, 255, 0.22)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(255, 255, 255, 0.22)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.22)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaWhite24",
+      "assetName": "figma-alpha-white-24",
+      "cssVariable": "--tl-color-figma-alpha-white-24",
+      "value": "rgba(255, 255, 255, 0.24)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(255, 255, 255, 0.24)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.24)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaWhite34",
+      "assetName": "figma-alpha-white-34",
+      "cssVariable": "--tl-color-figma-alpha-white-34",
+      "value": "rgba(255, 255, 255, 0.34)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(255, 255, 255, 0.34)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.34)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaWhite35",
+      "assetName": "figma-alpha-white-35",
+      "cssVariable": "--tl-color-figma-alpha-white-35",
+      "value": "rgba(255, 255, 255, 0.35)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(255, 255, 255, 0.35)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.35)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaWhite36",
+      "assetName": "figma-alpha-white-36",
+      "cssVariable": "--tl-color-figma-alpha-white-36",
+      "value": "rgba(255, 255, 255, 0.36)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(255, 255, 255, 0.36)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.36)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaWhite42",
+      "assetName": "figma-alpha-white-42",
+      "cssVariable": "--tl-color-figma-alpha-white-42",
+      "value": "rgba(255, 255, 255, 0.42)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(255, 255, 255, 0.42)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.42)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaWhite44",
+      "assetName": "figma-alpha-white-44",
+      "cssVariable": "--tl-color-figma-alpha-white-44",
+      "value": "rgba(255, 255, 255, 0.44)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(255, 255, 255, 0.44)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.44)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaWhite58",
+      "assetName": "figma-alpha-white-58",
+      "cssVariable": "--tl-color-figma-alpha-white-58",
+      "value": "rgba(255, 255, 255, 0.58)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(255, 255, 255, 0.58)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.58)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaWhite62",
+      "assetName": "figma-alpha-white-62",
+      "cssVariable": "--tl-color-figma-alpha-white-62",
+      "value": "rgba(255, 255, 255, 0.62)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(255, 255, 255, 0.62)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.62)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaWhite66",
+      "assetName": "figma-alpha-white-66",
+      "cssVariable": "--tl-color-figma-alpha-white-66",
+      "value": "rgba(255, 255, 255, 0.66)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(255, 255, 255, 0.66)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.66)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaWhite75",
+      "assetName": "figma-alpha-white-75",
+      "cssVariable": "--tl-color-figma-alpha-white-75",
+      "value": "rgba(255, 255, 255, 0.75)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(255, 255, 255, 0.75)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.75)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaWhite78",
+      "assetName": "figma-alpha-white-78",
+      "cssVariable": "--tl-color-figma-alpha-white-78",
+      "value": "rgba(255, 255, 255, 0.78)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(255, 255, 255, 0.78)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.78)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaWhite82",
+      "assetName": "figma-alpha-white-82",
+      "cssVariable": "--tl-color-figma-alpha-white-82",
+      "value": "rgba(255, 255, 255, 0.82)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(255, 255, 255, 0.82)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.82)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaWhite95",
+      "assetName": "figma-alpha-white-95",
+      "cssVariable": "--tl-color-figma-alpha-white-95",
+      "value": "rgba(255, 255, 255, 0.95)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(255, 255, 255, 0.95)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.95)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "alphaWhite98",
+      "assetName": "figma-alpha-white-98",
+      "cssVariable": "--tl-color-figma-alpha-white-98",
+      "value": "rgba(255, 255, 255, 0.98)",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "rgba(255, 255, 255, 0.98)",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.98)"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hex0d0a2c",
+      "assetName": "figma-hex-0d0a2c",
+      "cssVariable": "--tl-color-figma-hex-0d0a2c",
+      "value": "#0D0A2C",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#0D0A2C",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#0D0A2C"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hex111111",
+      "assetName": "figma-hex-111111",
+      "cssVariable": "--tl-color-figma-hex-111111",
+      "value": "#111111",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#111111",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#111111"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hex11b98d",
+      "assetName": "figma-hex-11b98d",
+      "cssVariable": "--tl-color-figma-hex-11b98d",
+      "value": "#11B98D",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#11B98D",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#11B98D"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hex181018",
+      "assetName": "figma-hex-181018",
+      "cssVariable": "--tl-color-figma-hex-181018",
+      "value": "#181018",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#181018",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#181018"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hex191926",
+      "assetName": "figma-hex-191926",
+      "cssVariable": "--tl-color-figma-hex-191926",
+      "value": "#191926",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#191926",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#191926"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hex222126",
+      "assetName": "figma-hex-222126",
+      "cssVariable": "--tl-color-figma-hex-222126",
+      "value": "#222126",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#222126",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#222126"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hex28c7e9",
+      "assetName": "figma-hex-28c7e9",
+      "cssVariable": "--tl-color-figma-hex-28c7e9",
+      "value": "#28C7E9",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#28C7E9",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#28C7E9"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hex29c6e8",
+      "assetName": "figma-hex-29c6e8",
+      "cssVariable": "--tl-color-figma-hex-29c6e8",
+      "value": "#29C6E8",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#29C6E8",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#29C6E8"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hex2c2b31",
+      "assetName": "figma-hex-2c2b31",
+      "cssVariable": "--tl-color-figma-hex-2c2b31",
+      "value": "#2C2B31",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#2C2B31",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#2C2B31"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hex2e2e2e",
+      "assetName": "figma-hex-2e2e2e",
+      "cssVariable": "--tl-color-figma-hex-2e2e2e",
+      "value": "#2E2E2E",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#2E2E2E",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#2E2E2E"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hex333237",
+      "assetName": "figma-hex-333237",
+      "cssVariable": "--tl-color-figma-hex-333237",
+      "value": "#333237",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#333237",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#333237"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hex4d4d57",
+      "assetName": "figma-hex-4d4d57",
+      "cssVariable": "--tl-color-figma-hex-4d4d57",
+      "value": "#4D4D57",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#4D4D57",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#4D4D57"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hex4e4e5a",
+      "assetName": "figma-hex-4e4e5a",
+      "cssVariable": "--tl-color-figma-hex-4e4e5a",
+      "value": "#4E4E5A",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#4E4E5A",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#4E4E5A"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hex5f36da",
+      "assetName": "figma-hex-5f36da",
+      "cssVariable": "--tl-color-figma-hex-5f36da",
+      "value": "#5F36DA",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#5F36DA",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#5F36DA"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hex60c737",
+      "assetName": "figma-hex-60c737",
+      "cssVariable": "--tl-color-figma-hex-60c737",
+      "value": "#60C737",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#60C737",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#60C737"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hex675f55",
+      "assetName": "figma-hex-675f55",
+      "cssVariable": "--tl-color-figma-hex-675f55",
+      "value": "#675F55",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#675F55",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#675F55"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hex6f7078",
+      "assetName": "figma-hex-6f7078",
+      "cssVariable": "--tl-color-figma-hex-6f7078",
+      "value": "#6F7078",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#6F7078",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#6F7078"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hex777777",
+      "assetName": "figma-hex-777777",
+      "cssVariable": "--tl-color-figma-hex-777777",
+      "value": "#777777",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#777777",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#777777"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hex7a7a84",
+      "assetName": "figma-hex-7a7a84",
+      "cssVariable": "--tl-color-figma-hex-7a7a84",
+      "value": "#7A7A84",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#7A7A84",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#7A7A84"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hex7f5cff",
+      "assetName": "figma-hex-7f5cff",
+      "cssVariable": "--tl-color-figma-hex-7f5cff",
+      "value": "#7F5CFF",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#7F5CFF",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#7F5CFF"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hex7f8088",
+      "assetName": "figma-hex-7f8088",
+      "cssVariable": "--tl-color-figma-hex-7f8088",
+      "value": "#7F8088",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#7F8088",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#7F8088"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hex8a5bff",
+      "assetName": "figma-hex-8a5bff",
+      "cssVariable": "--tl-color-figma-hex-8a5bff",
+      "value": "#8A5BFF",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#8A5BFF",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#8A5BFF"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hex8e5aff",
+      "assetName": "figma-hex-8e5aff",
+      "cssVariable": "--tl-color-figma-hex-8e5aff",
+      "value": "#8E5AFF",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#8E5AFF",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#8E5AFF"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hex8ed6ff",
+      "assetName": "figma-hex-8ed6ff",
+      "cssVariable": "--tl-color-figma-hex-8ed6ff",
+      "value": "#8ED6FF",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#8ED6FF",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#8ED6FF"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hex8f9098",
+      "assetName": "figma-hex-8f9098",
+      "cssVariable": "--tl-color-figma-hex-8f9098",
+      "value": "#8F9098",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#8F9098",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#8F9098"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hex9c9ca6",
+      "assetName": "figma-hex-9c9ca6",
+      "cssVariable": "--tl-color-figma-hex-9c9ca6",
+      "value": "#9C9CA6",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#9C9CA6",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#9C9CA6"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hexA8a9b1",
+      "assetName": "figma-hex-a8a9b1",
+      "cssVariable": "--tl-color-figma-hex-a8a9b1",
+      "value": "#A8A9B1",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#A8A9B1",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#A8A9B1"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hexA9aab0",
+      "assetName": "figma-hex-a9aab0",
+      "cssVariable": "--tl-color-figma-hex-a9aab0",
+      "value": "#A9AAB0",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#A9AAB0",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#A9AAB0"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hexB1b2b8",
+      "assetName": "figma-hex-b1b2b8",
+      "cssVariable": "--tl-color-figma-hex-b1b2b8",
+      "value": "#B1B2B8",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#B1B2B8",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#B1B2B8"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hexB5b6bd",
+      "assetName": "figma-hex-b5b6bd",
+      "cssVariable": "--tl-color-figma-hex-b5b6bd",
+      "value": "#B5B6BD",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#B5B6BD",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#B5B6BD"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hexC58515",
+      "assetName": "figma-hex-c58515",
+      "cssVariable": "--tl-color-figma-hex-c58515",
+      "value": "#C58515",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#C58515",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#C58515"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hexD7d8dd",
+      "assetName": "figma-hex-d7d8dd",
+      "cssVariable": "--tl-color-figma-hex-d7d8dd",
+      "value": "#D7D8DD",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#D7D8DD",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#D7D8DD"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hexDd9c1f",
+      "assetName": "figma-hex-dd9c1f",
+      "cssVariable": "--tl-color-figma-hex-dd9c1f",
+      "value": "#DD9C1F",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#DD9C1F",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#DD9C1F"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hexEeeeee",
+      "assetName": "figma-hex-eeeeee",
+      "cssVariable": "--tl-color-figma-hex-eeeeee",
+      "value": "#EEEEEE",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#EEEEEE",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#EEEEEE"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hexF0f0f3",
+      "assetName": "figma-hex-f0f0f3",
+      "cssVariable": "--tl-color-figma-hex-f0f0f3",
+      "value": "#F0F0F3",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#F0F0F3",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#F0F0F3"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hexF2f2f4",
+      "assetName": "figma-hex-f2f2f4",
+      "cssVariable": "--tl-color-figma-hex-f2f2f4",
+      "value": "#F2F2F4",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#F2F2F4",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#F2F2F4"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hexF5f5f7",
+      "assetName": "figma-hex-f5f5f7",
+      "cssVariable": "--tl-color-figma-hex-f5f5f7",
+      "value": "#F5F5F7",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#F5F5F7",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#F5F5F7"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hexF652b8",
+      "assetName": "figma-hex-f652b8",
+      "cssVariable": "--tl-color-figma-hex-f652b8",
+      "value": "#F652B8",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#F652B8",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#F652B8"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hexF6f6f7",
+      "assetName": "figma-hex-f6f6f7",
+      "cssVariable": "--tl-color-figma-hex-f6f6f7",
+      "value": "#F6F6F7",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#F6F6F7",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#F6F6F7"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hexF7f7f7",
+      "assetName": "figma-hex-f7f7f7",
+      "cssVariable": "--tl-color-figma-hex-f7f7f7",
+      "value": "#F7F7F7",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#F7F7F7",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#F7F7F7"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hexF8bd2d",
+      "assetName": "figma-hex-f8bd2d",
+      "cssVariable": "--tl-color-figma-hex-f8bd2d",
+      "value": "#F8BD2D",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#F8BD2D",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#F8BD2D"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hexFb4860",
+      "assetName": "figma-hex-fb4860",
+      "cssVariable": "--tl-color-figma-hex-fb4860",
+      "value": "#FB4860",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#FB4860",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#FB4860"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hexFe4a61",
+      "assetName": "figma-hex-fe4a61",
+      "cssVariable": "--tl-color-figma-hex-fe4a61",
+      "value": "#FE4A61",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#FE4A61",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#FE4A61"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hexFec83c",
+      "assetName": "figma-hex-fec83c",
+      "cssVariable": "--tl-color-figma-hex-fec83c",
+      "value": "#FEC83C",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#FEC83C",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#FEC83C"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hexFf3e93",
+      "assetName": "figma-hex-ff3e93",
+      "cssVariable": "--tl-color-figma-hex-ff3e93",
+      "value": "#FF3E93",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#FF3E93",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#FF3E93"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hexFf3f7f",
+      "assetName": "figma-hex-ff3f7f",
+      "cssVariable": "--tl-color-figma-hex-ff3f7f",
+      "value": "#FF3F7F",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#FF3F7F",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#FF3F7F"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hexFf4068",
+      "assetName": "figma-hex-ff4068",
+      "cssVariable": "--tl-color-figma-hex-ff4068",
+      "value": "#FF4068",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#FF4068",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#FF4068"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hexFf4f62",
+      "assetName": "figma-hex-ff4f62",
+      "cssVariable": "--tl-color-figma-hex-ff4f62",
+      "value": "#FF4F62",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#FF4F62",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#FF4F62"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hexFf6d00",
+      "assetName": "figma-hex-ff6d00",
+      "cssVariable": "--tl-color-figma-hex-ff6d00",
+      "value": "#FF6D00",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#FF6D00",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#FF6D00"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hexFf7600",
+      "assetName": "figma-hex-ff7600",
+      "cssVariable": "--tl-color-figma-hex-ff7600",
+      "value": "#FF7600",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#FF7600",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#FF7600"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hexFf7b00",
+      "assetName": "figma-hex-ff7b00",
+      "cssVariable": "--tl-color-figma-hex-ff7b00",
+      "value": "#FF7B00",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#FF7B00",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#FF7B00"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hexFf8b2e",
+      "assetName": "figma-hex-ff8b2e",
+      "cssVariable": "--tl-color-figma-hex-ff8b2e",
+      "value": "#FF8B2E",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#FF8B2E",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#FF8B2E"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hexFf9f00",
+      "assetName": "figma-hex-ff9f00",
+      "cssVariable": "--tl-color-figma-hex-ff9f00",
+      "value": "#FF9F00",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#FF9F00",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#FF9F00"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hexFfa000",
+      "assetName": "figma-hex-ffa000",
+      "cssVariable": "--tl-color-figma-hex-ffa000",
+      "value": "#FFA000",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#FFA000",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#FFA000"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hexFfdf27",
+      "assetName": "figma-hex-ffdf27",
+      "cssVariable": "--tl-color-figma-hex-ffdf27",
+      "value": "#FFDF27",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#FFDF27",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#FFDF27"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hexFff174",
+      "assetName": "figma-hex-fff174",
+      "cssVariable": "--tl-color-figma-hex-fff174",
+      "value": "#FFF174",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#FFF174",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#FFF174"
+      }
+    },
+    {
+      "group": "FigmaCalibrated",
+      "token": "hexFff176",
+      "assetName": "figma-hex-fff176",
+      "cssVariable": "--tl-color-figma-hex-fff176",
+      "value": "#FFF176",
+      "valueStatus": "calibrated-from-figma-and-prototype-audit",
+      "fallback": "#FFF176",
+      "source": "Figma TopLive-UI3 CODEX frame 45799:182716 plus local prototype color audit",
+      "modes": {
+        "universal": "#FFF176"
+      }
+    }
+  ],
+  "semantic": {},
+  "resolution": {
+    "updated": 142,
+    "missing": 0,
+    "colorSetsFound": 142,
+    "generatedAt": "2026-05-07T16:59:43.106Z",
+    "totalTokens": 291,
+    "figmaCalibrated": 149
+  }
+}

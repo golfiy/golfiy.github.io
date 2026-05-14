@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>TopLive Prototype</title>
+    <style id="tl-gate-style">
+      #tl-gate{position:fixed;inset:0;background:#0e0c14;display:flex;align-items:center;justify-content:center;z-index:99999;font-family:Inter,system-ui,sans-serif;}
+      #tl-gate .card{background:#1a1726;border:1px solid #2a2336;border-radius:18px;padding:28px 24px;width:300px;box-shadow:0 30px 60px rgba(0,0,0,.5);}
+      #tl-gate h1{color:#fff;font-size:18px;font-weight:700;margin:0 0 4px;letter-spacing:-0.01em;}
+      #tl-gate p{color:#9a93a8;font-size:13px;margin:0 0 18px;line-height:1.4;}
+      #tl-gate input{width:100%;box-sizing:border-box;background:#0e0c14;border:1px solid #2a2336;color:#fff;font:500 15px Inter,sans-serif;padding:11px 13px;border-radius:11px;outline:none;}
+      #tl-gate input:focus{border-color:#8a5bff;}
+      #tl-gate button{margin-top:12px;width:100%;background:#8a5bff;color:#fff;border:0;border-radius:11px;padding:12px;font:600 14px Inter,sans-serif;cursor:pointer;}
+      #tl-gate .err{color:#ff5a7a;font-size:12px;margin-top:8px;min-height:14px;}
+    </style>
+  </head>
+  <body style="margin:0;background:#14131c;color:#fff;font-family:Inter,sans-serif;display:flex;align-items:center;justify-content:center;height:100vh;">
+    <div id="tl-gate" hidden>
+      <form class="card" id="tl-gate-form" autocomplete="off">
+        <h1>TopLive Prototype</h1>
+        <p>Введите пароль для доступа к интерактивному прототипу.</p>
+        <input id="tl-gate-input" type="password" autofocus placeholder="Password" />
+        <div class="err" id="tl-gate-err"></div>
+        <button type="submit">Войти</button>
+      </form>
+    </div>
+    <p id="tl-loading">Loading TopLive prototype… <a href="./web/index.html#onboarding" style="color:#8a5bff;">Open manually</a></p>
+    <script>
+    (function(){
+      var KEY = "toplive:gate:v1";
+      var PASS = "1qaz2wsx";
+      var unlocked = sessionStorage.getItem(KEY) === "ok" || localStorage.getItem(KEY) === "ok";
+      function go(){ window.location.replace("./web/index.html#onboarding"); }
+      if (unlocked) { go(); return; }
+      var g = document.getElementById("tl-gate");
+      g.hidden = false;
+      document.documentElement.style.overflow = "hidden";
+      var f = document.getElementById("tl-gate-form");
+      var inp = document.getElementById("tl-gate-input");
+      var err = document.getElementById("tl-gate-err");
+      f.addEventListener("submit", function(e){
+        e.preventDefault();
+        if (inp.value === PASS) {
+          sessionStorage.setItem(KEY, "ok");
+          localStorage.setItem(KEY, "ok");
+          go();
+        } else {
+          err.textContent = "Неверный пароль";
+          inp.select();
+        }
+      });
+      setTimeout(function(){ inp.focus(); }, 50);
+    })();
+    </script>
+  </body>
+</html>

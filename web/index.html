@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TopLive Web Prototype</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css?v=nav-icons-restored" />
+    <style id="tl-gate-style">
+      #tl-gate{position:fixed;inset:0;background:#0e0c14;display:flex;align-items:center;justify-content:center;z-index:99999;font-family:Inter,system-ui,sans-serif;}
+      #tl-gate .card{background:#1a1726;border:1px solid #2a2336;border-radius:18px;padding:28px 24px;width:300px;box-shadow:0 30px 60px rgba(0,0,0,.5);}
+      #tl-gate h1{color:#fff;font-size:18px;font-weight:700;margin:0 0 4px;letter-spacing:-0.01em;}
+      #tl-gate p{color:#9a93a8;font-size:13px;margin:0 0 18px;line-height:1.4;}
+      #tl-gate input{width:100%;box-sizing:border-box;background:#0e0c14;border:1px solid #2a2336;color:#fff;font:500 15px Inter,sans-serif;padding:11px 13px;border-radius:11px;outline:none;}
+      #tl-gate input:focus{border-color:#8a5bff;}
+      #tl-gate button{margin-top:12px;width:100%;background:#8a5bff;color:#fff;border:0;border-radius:11px;padding:12px;font:600 14px Inter,sans-serif;cursor:pointer;}
+      #tl-gate .err{color:#ff5a7a;font-size:12px;margin-top:8px;min-height:14px;}
+    </style>
+    <script>
+    (function(){
+      var KEY = "toplive:gate:v1";
+      var PASS = "1qaz2wsx";
+      try { if (sessionStorage.getItem(KEY) === "ok" || localStorage.getItem(KEY) === "ok") return; } catch(e){}
+      document.documentElement.dataset.tlGate = "1";
+      document.addEventListener("DOMContentLoaded", function(){
+        if (document.documentElement.dataset.tlGate !== "1") return;
+        var overlay = document.createElement("div");
+        overlay.id = "tl-gate";
+        overlay.innerHTML = '<form class="card" id="tl-gate-form" autocomplete="off">'+
+          '<h1>TopLive Prototype</h1>'+
+          '<p>Введите пароль для доступа к интерактивному прототипу.</p>'+
+          '<input id="tl-gate-input" type="password" autofocus placeholder="Password" />'+
+          '<div class="err" id="tl-gate-err"></div>'+
+          '<button type="submit">Войти</button>'+
+          '</form>';
+        document.body.appendChild(overlay);
+        document.documentElement.style.overflow = "hidden";
+        var f = overlay.querySelector("#tl-gate-form");
+        var inp = overlay.querySelector("#tl-gate-input");
+        var err = overlay.querySelector("#tl-gate-err");
+        f.addEventListener("submit", function(e){
+          e.preventDefault();
+          if (inp.value === PASS) {
+            try { sessionStorage.setItem(KEY,"ok"); localStorage.setItem(KEY,"ok"); } catch(e){}
+            overlay.remove();
+            document.documentElement.style.overflow = "";
+            document.documentElement.dataset.tlGate = "";
+          } else {
+            err.textContent = "Неверный пароль";
+            inp.select();
+          }
+        });
+        setTimeout(function(){ inp.focus(); }, 50);
+      });
+    })();
+    </script>
+  </head>
+  <body>
+    <main class="prototype-shell">
+      <section class="phone-wrap" aria-label="Interactive TopLive phone prototype">
+        <div id="phone" class="phone"></div>
+        <div class="scenario-switch" aria-label="Switch user-type scenario" hidden>
+          <button class="scenario-switch-btn" data-scenario="organic" type="button">
+            <span class="scenario-switch-label">Сценарий 1</span>
+            <span class="scenario-switch-desc">Юзер + Юзер / органик юзер + стример</span>
+          </button>
+          <button class="scenario-switch-btn" data-scenario="combat" type="button">
+            <span class="scenario-switch-label">Сценарий 2</span>
+            <span class="scenario-switch-desc">Комбат юзер + стример</span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <script src="./app.js?v=nav-icons-restored"></script>
+  </body>
+</html>

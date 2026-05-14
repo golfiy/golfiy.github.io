@@ -1,0 +1,238 @@
+{
+  "app": "TopLive Web Flow Lab",
+  "version": "agent-kit-2026-05-08",
+  "runtime": {
+    "type": "static-html-css-js",
+    "entry": "web/index.html",
+    "recommendedLocalUrl": "http://127.0.0.1:8765/web/index.html#home",
+    "serveCommand": "python3 -m http.server 8765 --bind 127.0.0.1"
+  },
+  "routes": [
+    {
+      "id": "followings",
+      "hash": "#followings",
+      "renderer": "followingsScreen",
+      "screenType": "main-tab",
+      "description": "Following/Followers user grid",
+      "entrypoints": ["bottom-tab-following", "own-profile-following-row"],
+      "primaryActions": ["switch-follow-tab", "open-story", "open-conversation", "open-outgoing-call", "open-own-profile", "open-coinshop-overlay"]
+    },
+    {
+      "id": "online",
+      "hash": "#online",
+      "renderer": "onlineScreen",
+      "screenType": "main-tab",
+      "description": "Lounge/Online Users discovery grid",
+      "entrypoints": ["bottom-tab-lounge", "home-live-now"],
+      "primaryActions": ["open-story", "open-conversation", "open-outgoing-call", "open-own-profile", "open-coinshop-overlay"]
+    },
+    {
+      "id": "home",
+      "hash": "#home",
+      "renderer": "homeScreen",
+      "screenType": "main-tab",
+      "description": "Purple Video Chat matching home",
+      "entrypoints": ["bottom-tab-video-chat", "rate-exit", "report-block-from-call"],
+      "primaryActions": ["start-match-flow", "open-match-filter", "open-coinshop-overlay", "open-call-history", "open-lounge", "open-own-profile"]
+    },
+    {
+      "id": "story",
+      "hash": "#story",
+      "renderer": "storyScreen",
+      "screenType": "full-screen",
+      "description": "Story for selected user",
+      "entrypoints": ["followings-card", "lounge-card"],
+      "primaryActions": ["open-user-profile", "open-outgoing-call", "open-giftshop-overlay", "close-to-origin"]
+    },
+    {
+      "id": "user-profile",
+      "hash": "#user-profile",
+      "renderer": "otherUserProfileScreen",
+      "screenType": "profile",
+      "description": "Other user's profile",
+      "entrypoints": ["story-avatar", "conversation-profile", "direct-profile-link"],
+      "primaryActions": ["follow-user", "open-conversation", "open-outgoing-call", "back"]
+    },
+    {
+      "id": "profile",
+      "hash": "#profile",
+      "renderer": "profileScreen",
+      "screenType": "profile",
+      "description": "Own profile",
+      "entrypoints": ["own-avatar"],
+      "primaryActions": ["open-settings", "open-edit-profile", "open-followings", "back-to-return-screen"]
+    },
+    {
+      "id": "edit-profile",
+      "hash": "#edit-profile",
+      "renderer": "editProfileScreen",
+      "screenType": "form-mock",
+      "description": "Edit own profile mock",
+      "entrypoints": ["profile-edit-button"],
+      "primaryActions": ["back-to-profile", "preview-profile"]
+    },
+    {
+      "id": "coinshop",
+      "hash": "#coinshop",
+      "renderer": "coinshopScreen",
+      "screenType": "main-tab",
+      "description": "Standalone CoinShop",
+      "entrypoints": ["bottom-tab-shop"],
+      "primaryActions": ["buy-package-visual", "restore-visual", "bottom-tab-navigation"]
+    },
+    {
+      "id": "chats",
+      "hash": "#chats",
+      "renderer": "chatsScreen",
+      "screenType": "main-tab",
+      "description": "Chat inbox",
+      "entrypoints": ["bottom-tab-chats", "conversation-back"],
+      "primaryActions": ["switch-chat-tab", "open-conversation", "open-own-profile", "open-coinshop-overlay"]
+    },
+    {
+      "id": "history",
+      "hash": "#history",
+      "renderer": "historyScreen",
+      "screenType": "secondary-list",
+      "description": "Call History",
+      "entrypoints": ["home-call-history-button"],
+      "primaryActions": ["switch-history-tab", "open-outgoing-call", "back-home", "open-coinshop-overlay"]
+    },
+    {
+      "id": "settings",
+      "hash": "#settings",
+      "renderer": "settingsScreen",
+      "screenType": "settings",
+      "description": "Settings list mock",
+      "entrypoints": ["own-profile-settings-button"],
+      "primaryActions": ["back-profile", "toggle-visual"]
+    },
+    {
+      "id": "outgoing",
+      "hash": "#outgoing",
+      "renderer": "outgoingScreen",
+      "screenType": "call",
+      "description": "Outgoing call",
+      "entrypoints": ["any-video-call-button"],
+      "primaryActions": ["cancel-home", "auto-route-active-call-after-5s"]
+    },
+    {
+      "id": "incoming",
+      "hash": "#incoming",
+      "renderer": "incomingScreen",
+      "screenType": "call",
+      "description": "Incoming call",
+      "entrypoints": ["direct-route", "future-simulated-incoming"],
+      "primaryActions": ["decline-home", "accept-active-call"]
+    },
+    {
+      "id": "conversation",
+      "hash": "#conversation",
+      "renderer": "conversationScreen",
+      "screenType": "chat",
+      "description": "Direct conversation with Abigail",
+      "entrypoints": ["chat-row", "user-card-chat-button", "profile-chat-button"],
+      "primaryActions": ["back-chats", "open-user-profile", "open-outgoing-call", "open-media-picker", "open-giftshop-overlay", "open-chat-actions"]
+    },
+    {
+      "id": "active-call",
+      "hash": "#active-call",
+      "renderer": "activeCallScreen",
+      "screenType": "call",
+      "description": "Active video call",
+      "entrypoints": ["outgoing-auto", "incoming-accept", "match-accept-flow"],
+      "primaryActions": ["end-rate", "open-giftshop-overlay", "open-report-reasons"]
+    },
+    {
+      "id": "rate",
+      "hash": "#rate",
+      "renderer": "rateConversationScreen",
+      "screenType": "post-call",
+      "description": "Rate conversation after call",
+      "entrypoints": ["active-call-end"],
+      "primaryActions": ["send-home", "close-home"]
+    },
+    {
+      "id": "live",
+      "hash": "#live",
+      "renderer": "liveScreen",
+      "screenType": "main-tab",
+      "description": "Live broadcasters grid with Start Live CTA (replaces Video Chat in bottom tab)",
+      "entrypoints": ["bottom-tab-live"],
+      "primaryActions": ["open-story", "open-outgoing-call", "open-own-profile", "open-coinshop-overlay", "start-live"]
+    },
+    {
+      "id": "explore",
+      "hash": "#explore",
+      "renderer": "exploreScreen",
+      "screenType": "main-tab",
+      "description": "Explore tab with two-column grid and inner Explore/Connect segment (replaces Lounge in bottom tab)",
+      "entrypoints": ["bottom-tab-explore"],
+      "primaryActions": ["switch-explore-segment", "open-story", "follow-user", "open-coinshop-overlay", "open-filters"]
+    },
+    {
+      "id": "connect",
+      "hash": "#connect",
+      "renderer": "connectScreen",
+      "screenType": "swipe-deck",
+      "description": "Tinder-style swipe deck reached from Explore -> Connect segment",
+      "entrypoints": ["explore-connect-segment"],
+      "primaryActions": ["swipe-right-to-crush", "swipe-left-next-card", "switch-back-to-explore"]
+    },
+    {
+      "id": "crush",
+      "hash": "#crush",
+      "renderer": "crushScreen",
+      "screenType": "match-result",
+      "description": "It's a Crush! match screen shown after a right swipe in Connect",
+      "entrypoints": ["connect-swipe-right"],
+      "primaryActions": ["open-conversation", "close-to-connect"]
+    },
+    {
+      "id": "user-profile-v2",
+      "hash": "#user-profile-v2",
+      "renderer": "otherUserProfileScreenV2",
+      "screenType": "profile",
+      "description": "Alternative profile view added to code; not wired into navigation yet",
+      "entrypoints": ["direct-hash-only"],
+      "primaryActions": ["follow-user", "open-conversation", "back"]
+    }
+  ],
+  "overlays": [
+    {
+      "id": "coinshop",
+      "trigger": "data-overlay=\"coinshop\"",
+      "description": "CoinShop bottom sheet",
+      "importantRules": ["Do not open another CoinShop from inside CoinShop"]
+    },
+    {
+      "id": "giftshop",
+      "trigger": "data-overlay=\"giftshop\"",
+      "description": "GiftShop bottom sheet with categories"
+    },
+    {
+      "id": "match-filter",
+      "trigger": "data-overlay=\"match-filter\"",
+      "description": "Gender match filter sheet"
+    },
+    {
+      "id": "media-picker",
+      "trigger": "data-overlay=\"media-picker\"",
+      "description": "Conversation media picker sheet"
+    },
+    {
+      "id": "chat-actions",
+      "trigger": "data-overlay=\"chat-actions\"",
+      "description": "Chat actions, report, thanks, block/unblock states"
+    }
+  ],
+  "globalRules": {
+    "fontFamily": "Inter",
+    "letterSpacing": "0",
+    "homeIndicator": "hidden",
+    "backend": "none",
+    "realPayments": false,
+    "realVideo": false,
+    "realMessaging": false
+  }
+}

@@ -1,0 +1,1731 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "status": "complete-from-ios-asset-catalog",
+  "description": "Raw iOS color asset tokens extracted from SwiftGen Colors.swift and resolved from Colors.xcassets.",
+  "sourceFiles": [
+    "design/assets/reference/Colors.swift",
+    "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets"
+  ],
+  "totalTokens": 142,
+  "groups": {
+    "Colors": 108,
+    "Social": 4,
+    "Accent": 8,
+    "Additional": 8,
+    "Background": 5,
+    "Content": 5,
+    "Locker": 4
+  },
+  "colors": [
+    {
+      "group": "Colors",
+      "token": "additionalBarcelona10",
+      "assetName": "additionalBarcelona10",
+      "iosAccessor": "Colors.Colors.additionalBarcelona10",
+      "value": "#FEFBE1",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalBarcelona10.colorset/Contents.json",
+      "modes": {
+        "universal": "#FEFBE1"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalBarcelona100",
+      "assetName": "additionalBarcelona100",
+      "iosAccessor": "Colors.Colors.additionalBarcelona100",
+      "value": "#FFE81C",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalBarcelona100.colorset/Contents.json",
+      "modes": {
+        "universal": "#FFE81C"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalDubai10",
+      "assetName": "additionalDubai10",
+      "iosAccessor": "Colors.Colors.additionalDubai10",
+      "value": "#FFF4E8",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalDubai10.colorset/Contents.json",
+      "modes": {
+        "universal": "#FFF4E8"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalDubai100",
+      "assetName": "additionalDubai100",
+      "iosAccessor": "Colors.Colors.additionalDubai100",
+      "value": "#FCB664",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalDubai100.colorset/Contents.json",
+      "modes": {
+        "universal": "#FCB664"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalHague10",
+      "assetName": "additionalHague10",
+      "iosAccessor": "Colors.Colors.additionalHague10",
+      "value": "#EBF8EB",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalHague10.colorset/Contents.json",
+      "modes": {
+        "universal": "#EBF8EB"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalHague100",
+      "assetName": "additionalHague100",
+      "iosAccessor": "Colors.Colors.additionalHague100",
+      "value": "#29CCA3",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalHague100.colorset/Contents.json",
+      "modes": {
+        "universal": "#29CCA3"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalIstanbul10",
+      "assetName": "additionalIstanbul10",
+      "iosAccessor": "Colors.Colors.additionalIstanbul10",
+      "value": "#DCFFF5",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalIstanbul10.colorset/Contents.json",
+      "modes": {
+        "universal": "#DCFFF5"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalIstanbul100",
+      "assetName": "additionalIstanbul100",
+      "iosAccessor": "Colors.Colors.additionalIstanbul100",
+      "value": "#2AD8A5",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalIstanbul100.colorset/Contents.json",
+      "modes": {
+        "universal": "#2AD8A5"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalLaPalma10",
+      "assetName": "additionalLaPalma10",
+      "iosAccessor": "Colors.Colors.additionalLaPalma10",
+      "value": "#E6F5FC",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalLaPalma10.colorset/Contents.json",
+      "modes": {
+        "universal": "#E6F5FC"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalLaPalma100",
+      "assetName": "additionalLaPalma100",
+      "iosAccessor": "Colors.Colors.additionalLaPalma100",
+      "value": "#57C0ED",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalLaPalma100.colorset/Contents.json",
+      "modes": {
+        "universal": "#57C0ED"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalMaldives10",
+      "assetName": "additionalMaldives10",
+      "iosAccessor": "Colors.Colors.additionalMaldives10",
+      "value": "#E7F8F7",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalMaldives10.colorset/Contents.json",
+      "modes": {
+        "universal": "#E7F8F7"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalMaldives100",
+      "assetName": "additionalMaldives100",
+      "iosAccessor": "Colors.Colors.additionalMaldives100",
+      "value": "#00A49C",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalMaldives100.colorset/Contents.json",
+      "modes": {
+        "universal": "#00A49C"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalNice10",
+      "assetName": "additionalNice10",
+      "iosAccessor": "Colors.Colors.additionalNice10",
+      "value": "#E4F8F8",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalNice10.colorset/Contents.json",
+      "modes": {
+        "universal": "#E4F8F8"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalNice100",
+      "assetName": "additionalNice100",
+      "iosAccessor": "Colors.Colors.additionalNice100",
+      "value": "#4BD3D3",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalNice100.colorset/Contents.json",
+      "modes": {
+        "universal": "#4BD3D3"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalParis10",
+      "assetName": "additionalParis10",
+      "iosAccessor": "Colors.Colors.additionalParis10",
+      "value": "#F0F0FE",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalParis10.colorset/Contents.json",
+      "modes": {
+        "universal": "#F0F0FE"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalParis100",
+      "assetName": "additionalParis100",
+      "iosAccessor": "Colors.Colors.additionalParis100",
+      "value": "#8888FF",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalParis100.colorset/Contents.json",
+      "modes": {
+        "universal": "#8888FF"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalPorto10",
+      "assetName": "additionalPorto10",
+      "iosAccessor": "Colors.Colors.additionalPorto10",
+      "value": "#FFF1EB",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalPorto10.colorset/Contents.json",
+      "modes": {
+        "universal": "#FFF1EB"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalPorto100",
+      "assetName": "additionalPorto100",
+      "iosAccessor": "Colors.Colors.additionalPorto100",
+      "value": "#FEA17A",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalPorto100.colorset/Contents.json",
+      "modes": {
+        "universal": "#FEA17A"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalReykjavik10",
+      "assetName": "additionalReykjavik10",
+      "iosAccessor": "Colors.Colors.additionalReykjavik10",
+      "value": "#F2F8E7",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalReykjavik10.colorset/Contents.json",
+      "modes": {
+        "universal": "#F2F8E7"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalReykjavik100",
+      "assetName": "additionalReykjavik100",
+      "iosAccessor": "Colors.Colors.additionalReykjavik100",
+      "value": "#AAD05F",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalReykjavik100.colorset/Contents.json",
+      "modes": {
+        "universal": "#AAD05F"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalSeoul10",
+      "assetName": "additionalSeoul10",
+      "iosAccessor": "Colors.Colors.additionalSeoul10",
+      "value": "#F5EFFE",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalSeoul10.colorset/Contents.json",
+      "modes": {
+        "universal": "#F5EFFE"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalSeoul100",
+      "assetName": "additionalSeoul100",
+      "iosAccessor": "Colors.Colors.additionalSeoul100",
+      "value": "#A868FF",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalSeoul100.colorset/Contents.json",
+      "modes": {
+        "universal": "#A868FF"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalTallin10",
+      "assetName": "additionalTallin10",
+      "iosAccessor": "Colors.Colors.additionalTallin10",
+      "value": "#ECF1FF",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalTallin10.colorset/Contents.json",
+      "modes": {
+        "universal": "#ECF1FF"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalTallin100",
+      "assetName": "additionalTallin100",
+      "iosAccessor": "Colors.Colors.additionalTallin100",
+      "value": "#5F8BFE",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalTallin100.colorset/Contents.json",
+      "modes": {
+        "universal": "#5F8BFE"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalTallin40",
+      "assetName": "additionalTallin40",
+      "iosAccessor": "Colors.Colors.additionalTallin40",
+      "value": "#C1D4F0",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalTallin40.colorset/Contents.json",
+      "modes": {
+        "universal": "#C1D4F0"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalTokyo10",
+      "assetName": "additionalTokyo10",
+      "iosAccessor": "Colors.Colors.additionalTokyo10",
+      "value": "#FAEFFA",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalTokyo10.colorset/Contents.json",
+      "modes": {
+        "universal": "#FAEFFA"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "additionalTokyo100",
+      "assetName": "additionalTokyo100",
+      "iosAccessor": "Colors.Colors.additionalTokyo100",
+      "value": "#EB89EB",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/additionalTokyo100.colorset/Contents.json",
+      "modes": {
+        "universal": "#EB89EB"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "alpha12",
+      "assetName": "alpha12",
+      "iosAccessor": "Colors.Colors.alpha12",
+      "value": "rgba(25, 25, 38, 0.12)",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/alpha12.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(25, 25, 38, 0.12)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "alpha12Inverted",
+      "assetName": "alpha12Inverted",
+      "iosAccessor": "Colors.Colors.alpha12Inverted",
+      "value": "rgba(255, 255, 255, 0.12)",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/alpha12Inverted.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.12)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "alpha32",
+      "assetName": "alpha32",
+      "iosAccessor": "Colors.Colors.alpha32",
+      "value": "rgba(35, 35, 41, 0.32)",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/alpha32.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(35, 35, 41, 0.32)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "alpha32Inverted",
+      "assetName": "alpha32Inverted",
+      "iosAccessor": "Colors.Colors.alpha32Inverted",
+      "value": "rgba(255, 255, 255, 0.32)",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/alpha32Inverted.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.32)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "alpha4",
+      "assetName": "alpha4",
+      "iosAccessor": "Colors.Colors.alpha4",
+      "value": "rgba(25, 25, 38, 0.04)",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/alpha4.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(25, 25, 38, 0.04)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "alpha48",
+      "assetName": "alpha48",
+      "iosAccessor": "Colors.Colors.alpha48",
+      "value": "rgba(35, 35, 41, 0.48)",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/alpha48.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(35, 35, 41, 0.48)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "alpha48Inverted",
+      "assetName": "alpha48Inverted",
+      "iosAccessor": "Colors.Colors.alpha48Inverted",
+      "value": "rgba(255, 255, 255, 0.48)",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/alpha48Inverted.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.48)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "alpha4Inverted",
+      "assetName": "alpha4Inverted",
+      "iosAccessor": "Colors.Colors.alpha4Inverted",
+      "value": "rgba(255, 255, 255, 0.04)",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/alpha4Inverted.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.04)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "alpha64",
+      "assetName": "alpha64",
+      "iosAccessor": "Colors.Colors.alpha64",
+      "value": "rgba(33, 33, 42, 0.64)",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/alpha64.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(33, 33, 42, 0.64)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "alpha64Inverted",
+      "assetName": "alpha64Inverted",
+      "iosAccessor": "Colors.Colors.alpha64Inverted",
+      "value": "rgba(255, 255, 255, 0.64)",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/alpha64Inverted.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.64)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "alpha80",
+      "assetName": "alpha80",
+      "iosAccessor": "Colors.Colors.alpha80",
+      "value": "rgba(35, 35, 41, 0.8)",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/alpha80.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(35, 35, 41, 0.8)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "alpha80Inverted",
+      "assetName": "alpha80Inverted",
+      "iosAccessor": "Colors.Colors.alpha80Inverted",
+      "value": "rgba(255, 255, 255, 0.8)",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/alpha80Inverted.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.8)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "alpha92",
+      "assetName": "alpha92",
+      "iosAccessor": "Colors.Colors.alpha92",
+      "value": "rgba(28, 28, 33, 0.92)",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/alpha92.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(28, 28, 33, 0.92)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "alpha92Inverted",
+      "assetName": "alpha92Inverted",
+      "iosAccessor": "Colors.Colors.alpha92Inverted",
+      "value": "rgba(255, 255, 255, 0.92)",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/alpha92Inverted.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.92)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "backgrounds100",
+      "assetName": "backgrounds100",
+      "iosAccessor": "Colors.Colors.backgrounds100",
+      "value": "#FFFFFF",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/backgrounds100.colorset/Contents.json",
+      "modes": {
+        "universal": "#FFFFFF"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "backgrounds100Inverted",
+      "assetName": "backgrounds100Inverted",
+      "iosAccessor": "Colors.Colors.backgrounds100Inverted",
+      "value": "#17191B",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/backgrounds100Inverted.colorset/Contents.json",
+      "modes": {
+        "universal": "#17191B"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "backgrounds60",
+      "assetName": "backgrounds60",
+      "iosAccessor": "Colors.Colors.backgrounds60",
+      "value": "#F3F3F3",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/backgrounds60.colorset/Contents.json",
+      "modes": {
+        "universal": "#F3F3F3"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "backgrounds80",
+      "assetName": "backgrounds80",
+      "iosAccessor": "Colors.Colors.backgrounds80",
+      "value": "#F7F7F8",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/backgrounds80.colorset/Contents.json",
+      "modes": {
+        "universal": "#F7F7F8"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "backgrounds80Inverted",
+      "assetName": "backgrounds80Inverted",
+      "iosAccessor": "Colors.Colors.backgrounds80Inverted",
+      "value": "#1D1F21",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/backgrounds80Inverted.colorset/Contents.json",
+      "modes": {
+        "universal": "#1D1F21"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "brandsTlPrimaryNew",
+      "assetName": "brandsTlPrimaryNew",
+      "iosAccessor": "Colors.Colors.brandsTlPrimaryNew",
+      "value": "#6445ED",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/brandsTlPrimaryNew.colorset/Contents.json",
+      "modes": {
+        "universal": "#6445ED"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "brandsTlPrimaryVariantNew",
+      "assetName": "brandsTlPrimaryVariantNew",
+      "iosAccessor": "Colors.Colors.brandsTlPrimaryVariantNew",
+      "value": "#4B2CC9",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/brandsTlPrimaryVariantNew.colorset/Contents.json",
+      "modes": {
+        "universal": "#4B2CC9"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "brandsTlQuaternary",
+      "assetName": "brandsTlQuaternary",
+      "iosAccessor": "Colors.Colors.brandsTlQuaternary",
+      "value": "#FAE8BF",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/brandsTlQuaternary.colorset/Contents.json",
+      "modes": {
+        "universal": "#FAE8BF"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "brandsTlTertiary",
+      "assetName": "brandsTlTertiary",
+      "iosAccessor": "Colors.Colors.brandsTlTertiary",
+      "value": "#4777EE",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/brandsTlTertiary.colorset/Contents.json",
+      "modes": {
+        "universal": "#4777EE"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "brandsTlTertiaryVariant",
+      "assetName": "brandsTlTertiaryVariant",
+      "iosAccessor": "Colors.Colors.brandsTlTertiaryVariant",
+      "value": "#111056",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/brandsTlTertiaryVariant.colorset/Contents.json",
+      "modes": {
+        "universal": "#111056"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "content100",
+      "assetName": "content100",
+      "iosAccessor": "Colors.Colors.content100",
+      "value": "#111212",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/content100.colorset/Contents.json",
+      "modes": {
+        "universal": "#111212"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "content100Inverted",
+      "assetName": "content100Inverted",
+      "iosAccessor": "Colors.Colors.content100Inverted",
+      "value": "#FFFFFF",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/content100Inverted.colorset/Contents.json",
+      "modes": {
+        "universal": "#FFFFFF"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "content40",
+      "assetName": "content40",
+      "iosAccessor": "Colors.Colors.content40",
+      "value": "#A1A2A5",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/content40.colorset/Contents.json",
+      "modes": {
+        "universal": "#A1A2A5"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "content80",
+      "assetName": "content80",
+      "iosAccessor": "Colors.Colors.content80",
+      "value": "#5F5F62",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/content80.colorset/Contents.json",
+      "modes": {
+        "universal": "#5F5F62"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "content80Inverted",
+      "assetName": "content80Inverted",
+      "iosAccessor": "Colors.Colors.content80Inverted",
+      "value": "rgba(255, 255, 255, 0.8)",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/content80Inverted.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.8)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "content90",
+      "assetName": "content90",
+      "iosAccessor": "Colors.Colors.content90",
+      "value": "#353538",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/content90.colorset/Contents.json",
+      "modes": {
+        "universal": "#353538"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsBackgroundsBottom",
+      "assetName": "gradientsBackgroundsBottom",
+      "iosAccessor": "Colors.Colors.gradientsBackgroundsBottom",
+      "value": "rgba(0, 0, 0, 0.01)",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsBackgroundsBottom.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(0, 0, 0, 0.01)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsBackgroundsBurqa1",
+      "assetName": "gradientsBackgroundsBurqa1",
+      "iosAccessor": "Colors.Colors.gradientsBackgroundsBurqa1",
+      "value": "rgba(0, 0, 0, 0.01)",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsBackgroundsBurqa1.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(0, 0, 0, 0.01)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsBackgroundsBurqa2",
+      "assetName": "gradientsBackgroundsBurqa2",
+      "iosAccessor": "Colors.Colors.gradientsBackgroundsBurqa2",
+      "value": "rgba(0, 0, 0, 0.64)",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsBackgroundsBurqa2.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(0, 0, 0, 0.64)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsBackgroundsTop",
+      "assetName": "gradientsBackgroundsTop",
+      "iosAccessor": "Colors.Colors.gradientsBackgroundsTop",
+      "value": "rgba(0, 0, 0, 0.64)",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsBackgroundsTop.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(0, 0, 0, 0.64)"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsBrandsPrimary",
+      "assetName": "gradientsBrandsPrimary",
+      "iosAccessor": "Colors.Colors.gradientsBrandsPrimary",
+      "value": "#5A31FF",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsBrandsPrimary.colorset/Contents.json",
+      "modes": {
+        "universal": "#5A31FF"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsBrandsSecondary",
+      "assetName": "gradientsBrandsSecondary",
+      "iosAccessor": "Colors.Colors.gradientsBrandsSecondary",
+      "value": "#BDC9F2",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsBrandsSecondary.colorset/Contents.json",
+      "modes": {
+        "universal": "#BDC9F2"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsBrandsTl1",
+      "assetName": "gradientsBrandsTl1",
+      "iosAccessor": "Colors.Colors.gradientsBrandsTl1",
+      "value": "#D95EF8",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsBrandsTl1.colorset/Contents.json",
+      "modes": {
+        "universal": "#D95EF8"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsBrandsTl2",
+      "assetName": "gradientsBrandsTl2",
+      "iosAccessor": "Colors.Colors.gradientsBrandsTl2",
+      "value": "#F9FAFA",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsBrandsTl2.colorset/Contents.json",
+      "modes": {
+        "universal": "#F9FAFA"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsBrandsTlPrimary",
+      "assetName": "gradientsBrandsTlPrimary",
+      "iosAccessor": "Colors.Colors.gradientsBrandsTlPrimary",
+      "value": "#893ED4",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsBrandsTlPrimary.colorset/Contents.json",
+      "modes": {
+        "universal": "#893ED4"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsBrandsTlSecondary",
+      "assetName": "gradientsBrandsTlSecondary",
+      "iosAccessor": "Colors.Colors.gradientsBrandsTlSecondary",
+      "value": "#C4CFF3",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsBrandsTlSecondary.colorset/Contents.json",
+      "modes": {
+        "universal": "#C4CFF3"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsBrandsTlVariant1",
+      "assetName": "gradientsBrandsTlVariant1",
+      "iosAccessor": "Colors.Colors.gradientsBrandsTlVariant1",
+      "value": "#4B2CC9",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsBrandsTlVariant1.colorset/Contents.json",
+      "modes": {
+        "universal": "#4B2CC9"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsBrandsTlVariant2",
+      "assetName": "gradientsBrandsTlVariant2",
+      "iosAccessor": "Colors.Colors.gradientsBrandsTlVariant2",
+      "value": "#887BD9",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsBrandsTlVariant2.colorset/Contents.json",
+      "modes": {
+        "universal": "#887BD9"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsBarcelona",
+      "assetName": "gradientsTripsBarcelona",
+      "iosAccessor": "Colors.Colors.gradientsTripsBarcelona",
+      "value": "#FDC829",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsBarcelona.colorset/Contents.json",
+      "modes": {
+        "universal": "#FDC829"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsCalendula",
+      "assetName": "gradientsTripsCalendula",
+      "iosAccessor": "Colors.Colors.gradientsTripsCalendula",
+      "value": "#F88745",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsCalendula.colorset/Contents.json",
+      "modes": {
+        "universal": "#F88745"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsCmc",
+      "assetName": "gradientsTripsCmc",
+      "iosAccessor": "Colors.Colors.gradientsTripsCmc",
+      "value": "#F43C5A",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsCmc.colorset/Contents.json",
+      "modes": {
+        "universal": "#F43C5A"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsDubai",
+      "assetName": "gradientsTripsDubai",
+      "iosAccessor": "Colors.Colors.gradientsTripsDubai",
+      "value": "#61E06E",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsDubai.colorset/Contents.json",
+      "modes": {
+        "universal": "#61E06E"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsIstanbul",
+      "assetName": "gradientsTripsIstanbul",
+      "iosAccessor": "Colors.Colors.gradientsTripsIstanbul",
+      "value": "#2AD8A5",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsIstanbul.colorset/Contents.json",
+      "modes": {
+        "universal": "#2AD8A5"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsLapalma1",
+      "assetName": "gradientsTripsLapalma1",
+      "iosAccessor": "Colors.Colors.gradientsTripsLapalma1",
+      "value": "#57C0ED",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsLapalma1.colorset/Contents.json",
+      "modes": {
+        "universal": "#57C0ED"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsLapalma2",
+      "assetName": "gradientsTripsLapalma2",
+      "iosAccessor": "Colors.Colors.gradientsTripsLapalma2",
+      "value": "#038FE9",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsLapalma2.colorset/Contents.json",
+      "modes": {
+        "universal": "#038FE9"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsNicce",
+      "assetName": "gradientsTripsNicce",
+      "iosAccessor": "Colors.Colors.gradientsTripsNicce",
+      "value": "#4BD3D3",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsNicce.colorset/Contents.json",
+      "modes": {
+        "universal": "#4BD3D3"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsOldgood",
+      "assetName": "gradientsTripsOldgood",
+      "iosAccessor": "Colors.Colors.gradientsTripsOldgood",
+      "value": "#ED2979",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsOldgood.colorset/Contents.json",
+      "modes": {
+        "universal": "#ED2979"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsPl",
+      "assetName": "gradientsTripsPl",
+      "iosAccessor": "Colors.Colors.gradientsTripsPl",
+      "value": "#F85EBA",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsPl.colorset/Contents.json",
+      "modes": {
+        "universal": "#F85EBA"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsPoppy",
+      "assetName": "gradientsTripsPoppy",
+      "iosAccessor": "Colors.Colors.gradientsTripsPoppy",
+      "value": "#F27C7C",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsPoppy.colorset/Contents.json",
+      "modes": {
+        "universal": "#F27C7C"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsPorto",
+      "assetName": "gradientsTripsPorto",
+      "iosAccessor": "Colors.Colors.gradientsTripsPorto",
+      "value": "#00974E",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsPorto.colorset/Contents.json",
+      "modes": {
+        "universal": "#00974E"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsSeoul1",
+      "assetName": "gradientsTripsSeoul1",
+      "iosAccessor": "Colors.Colors.gradientsTripsSeoul1",
+      "value": "#A868FF",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsSeoul1.colorset/Contents.json",
+      "modes": {
+        "universal": "#A868FF"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsSeoul2",
+      "assetName": "gradientsTripsSeoul2",
+      "iosAccessor": "Colors.Colors.gradientsTripsSeoul2",
+      "value": "#A868FF",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsSeoul2.colorset/Contents.json",
+      "modes": {
+        "universal": "#A868FF"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsTallin1",
+      "assetName": "gradientsTripsTallin1",
+      "iosAccessor": "Colors.Colors.gradientsTripsTallin1",
+      "value": "#5F8BFE",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsTallin1.colorset/Contents.json",
+      "modes": {
+        "universal": "#5F8BFE"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsTallin2",
+      "assetName": "gradientsTripsTallin2",
+      "iosAccessor": "Colors.Colors.gradientsTripsTallin2",
+      "value": "#5F8BFE",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsTallin2.colorset/Contents.json",
+      "modes": {
+        "universal": "#5F8BFE"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsTimes",
+      "assetName": "gradientsTripsTimes",
+      "iosAccessor": "Colors.Colors.gradientsTripsTimes",
+      "value": "#F9B84C",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsTimes.colorset/Contents.json",
+      "modes": {
+        "universal": "#F9B84C"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "gradientsTripsX",
+      "assetName": "gradientsTripsX",
+      "iosAccessor": "Colors.Colors.gradientsTripsX",
+      "value": "#16BEAF",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/gradientsTripsX.colorset/Contents.json",
+      "modes": {
+        "universal": "#16BEAF"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianCalendula10",
+      "assetName": "utilitarianCalendula10",
+      "iosAccessor": "Colors.Colors.utilitarianCalendula10",
+      "value": "#FEF3EC",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianCalendula10.colorset/Contents.json",
+      "modes": {
+        "universal": "#FEF3EC"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianCalendula100",
+      "assetName": "utilitarianCalendula100",
+      "iosAccessor": "Colors.Colors.utilitarianCalendula100",
+      "value": "#FFA800",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianCalendula100.colorset/Contents.json",
+      "modes": {
+        "universal": "#FFA800"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianCalendula120",
+      "assetName": "utilitarianCalendula120",
+      "iosAccessor": "Colors.Colors.utilitarianCalendula120",
+      "value": "#F05C08",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianCalendula120.colorset/Contents.json",
+      "modes": {
+        "universal": "#F05C08"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianCalendula30",
+      "assetName": "utilitarianCalendula30",
+      "iosAccessor": "Colors.Colors.utilitarianCalendula30",
+      "value": "#FDDBC7",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianCalendula30.colorset/Contents.json",
+      "modes": {
+        "universal": "#FDDBC7"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianCalendula60",
+      "assetName": "utilitarianCalendula60",
+      "iosAccessor": "Colors.Colors.utilitarianCalendula60",
+      "value": "#FAA473",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianCalendula60.colorset/Contents.json",
+      "modes": {
+        "universal": "#FAA473"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianFreedom10",
+      "assetName": "utilitarianFreedom10",
+      "iosAccessor": "Colors.Colors.utilitarianFreedom10",
+      "value": "#E5FBEE",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianFreedom10.colorset/Contents.json",
+      "modes": {
+        "universal": "#E5FBEE"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianFreedom100",
+      "assetName": "utilitarianFreedom100",
+      "iosAccessor": "Colors.Colors.utilitarianFreedom100",
+      "value": "#66E59B",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianFreedom100.colorset/Contents.json",
+      "modes": {
+        "universal": "#66E59B"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianFreedom110",
+      "assetName": "utilitarianFreedom110",
+      "iosAccessor": "Colors.Colors.utilitarianFreedom110",
+      "value": "#39D769",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianFreedom110.colorset/Contents.json",
+      "modes": {
+        "universal": "#39D769"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianFreedom115",
+      "assetName": "utilitarianFreedom115",
+      "iosAccessor": "Colors.Colors.utilitarianFreedom115",
+      "value": "#36CD5A",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianFreedom115.colorset/Contents.json",
+      "modes": {
+        "universal": "#36CD5A"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianFreedom120",
+      "assetName": "utilitarianFreedom120",
+      "iosAccessor": "Colors.Colors.utilitarianFreedom120",
+      "value": "#27AE60",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianFreedom120.colorset/Contents.json",
+      "modes": {
+        "universal": "#27AE60"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianFreedom30",
+      "assetName": "utilitarianFreedom30",
+      "iosAccessor": "Colors.Colors.utilitarianFreedom30",
+      "value": "#CCF6DE",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianFreedom30.colorset/Contents.json",
+      "modes": {
+        "universal": "#CCF6DE"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianFreedom60",
+      "assetName": "utilitarianFreedom60",
+      "iosAccessor": "Colors.Colors.utilitarianFreedom60",
+      "value": "#99EDBD",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianFreedom60.colorset/Contents.json",
+      "modes": {
+        "universal": "#99EDBD"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianPoppy10",
+      "assetName": "utilitarianPoppy10",
+      "iosAccessor": "Colors.Colors.utilitarianPoppy10",
+      "value": "#FDEEEE",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianPoppy10.colorset/Contents.json",
+      "modes": {
+        "universal": "#FDEEEE"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianPoppy100",
+      "assetName": "utilitarianPoppy100",
+      "iosAccessor": "Colors.Colors.utilitarianPoppy100",
+      "value": "#EE5050",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianPoppy100.colorset/Contents.json",
+      "modes": {
+        "universal": "#EE5050"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianPoppy110",
+      "assetName": "utilitarianPoppy110",
+      "iosAccessor": "Colors.Colors.utilitarianPoppy110",
+      "value": "#F93656",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianPoppy110.colorset/Contents.json",
+      "modes": {
+        "universal": "#F93656"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianPoppy120",
+      "assetName": "utilitarianPoppy120",
+      "iosAccessor": "Colors.Colors.utilitarianPoppy120",
+      "value": "#ED2121",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianPoppy120.colorset/Contents.json",
+      "modes": {
+        "universal": "#ED2121"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianPoppy30",
+      "assetName": "utilitarianPoppy30",
+      "iosAccessor": "Colors.Colors.utilitarianPoppy30",
+      "value": "#FACECE",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianPoppy30.colorset/Contents.json",
+      "modes": {
+        "universal": "#FACECE"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "utilitarianPoppy60",
+      "assetName": "utilitarianPoppy60",
+      "iosAccessor": "Colors.Colors.utilitarianPoppy60",
+      "value": "#F27C7C",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/utilitarianPoppy60.colorset/Contents.json",
+      "modes": {
+        "universal": "#F27C7C"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "vipBronze",
+      "assetName": "vipBronze",
+      "iosAccessor": "Colors.Colors.vipBronze",
+      "value": "#FEB979",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/vipBronze.colorset/Contents.json",
+      "modes": {
+        "universal": "#FEB979"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "vipGold",
+      "assetName": "vipGold",
+      "iosAccessor": "Colors.Colors.vipGold",
+      "value": "#FECD00",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/vipGold.colorset/Contents.json",
+      "modes": {
+        "universal": "#FECD00"
+      }
+    },
+    {
+      "group": "Colors",
+      "token": "vipSilver",
+      "assetName": "vipSilver",
+      "iosAccessor": "Colors.Colors.vipSilver",
+      "value": "#D9D9D9",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Colors/vipSilver.colorset/Contents.json",
+      "modes": {
+        "universal": "#D9D9D9"
+      }
+    },
+    {
+      "group": "Social",
+      "token": "apple",
+      "assetName": "apple",
+      "iosAccessor": "Colors.Social.apple",
+      "value": "#13191F",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Social/apple.colorset/Contents.json",
+      "modes": {
+        "universal": "#13191F"
+      }
+    },
+    {
+      "group": "Social",
+      "token": "facebook",
+      "assetName": "facebook",
+      "iosAccessor": "Colors.Social.facebook",
+      "value": "#4267B2",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Social/facebook.colorset/Contents.json",
+      "modes": {
+        "universal": "#4267B2"
+      }
+    },
+    {
+      "group": "Social",
+      "token": "google",
+      "assetName": "google",
+      "iosAccessor": "Colors.Social.google",
+      "value": "#F1F2F5",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Social/google.colorset/Contents.json",
+      "modes": {
+        "universal": "#F1F2F5"
+      }
+    },
+    {
+      "group": "Social",
+      "token": "snapchat",
+      "assetName": "snapchat",
+      "iosAccessor": "Colors.Social.snapchat",
+      "value": "#FEFC00",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/Social/snapchat.colorset/Contents.json",
+      "modes": {
+        "universal": "#FEFC00"
+      }
+    },
+    {
+      "group": "Accent",
+      "token": "accentCalls",
+      "assetName": "accent_calls",
+      "iosAccessor": "Colors.Accent.accentCalls",
+      "value": "#2BC14E",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/accent/accent_calls.colorset/Contents.json",
+      "modes": {
+        "universal": "#2BC14E"
+      }
+    },
+    {
+      "group": "Accent",
+      "token": "accentCoins",
+      "assetName": "accent_coins",
+      "iosAccessor": "Colors.Accent.accentCoins",
+      "value": "#2FC47F",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/accent/accent_coins.colorset/Contents.json",
+      "modes": {
+        "universal": "#2FC47F"
+      }
+    },
+    {
+      "group": "Accent",
+      "token": "accentPrim",
+      "assetName": "accent_prim",
+      "iosAccessor": "Colors.Accent.accentPrim",
+      "value": "#F84747",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/accent/accent_prim.colorset/Contents.json",
+      "modes": {
+        "universal": "#F84747"
+      }
+    },
+    {
+      "group": "Accent",
+      "token": "accentPrimAdditional",
+      "assetName": "accent_prim_additional",
+      "iosAccessor": "Colors.Accent.accentPrimAdditional",
+      "value": "#FEEDED",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/accent/accent_prim_additional.colorset/Contents.json",
+      "modes": {
+        "universal": "#FEEDED"
+      }
+    },
+    {
+      "group": "Accent",
+      "token": "accentSale",
+      "assetName": "accent_sale",
+      "iosAccessor": "Colors.Accent.accentSale",
+      "value": "#30D35A",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/accent/accent_sale.colorset/Contents.json",
+      "modes": {
+        "universal": "#30D35A"
+      }
+    },
+    {
+      "group": "Accent",
+      "token": "accentSec",
+      "assetName": "accent_sec",
+      "iosAccessor": "Colors.Accent.accentSec",
+      "value": "#7338C7",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/accent/accent_sec.colorset/Contents.json",
+      "modes": {
+        "universal": "#7338C7"
+      }
+    },
+    {
+      "group": "Accent",
+      "token": "accentSecAdditional",
+      "assetName": "accent_sec_additional",
+      "iosAccessor": "Colors.Accent.accentSecAdditional",
+      "value": "#F3EEF8",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/accent/accent_sec_additional.colorset/Contents.json",
+      "modes": {
+        "universal": "#F3EEF8"
+      }
+    },
+    {
+      "group": "Accent",
+      "token": "accentThird",
+      "assetName": "accent_third",
+      "iosAccessor": "Colors.Accent.accentThird",
+      "value": "#FF8753",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/accent/accent_third.colorset/Contents.json",
+      "modes": {
+        "universal": "#FF8753"
+      }
+    },
+    {
+      "group": "Additional",
+      "token": "additionalChatMediaBkgrd",
+      "assetName": "additional_chat_media_bkgrd",
+      "iosAccessor": "Colors.Additional.additionalChatMediaBkgrd",
+      "value": "#131313",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/additional/additional_chat_media_bkgrd.colorset/Contents.json",
+      "modes": {
+        "universal": "#131313"
+      }
+    },
+    {
+      "group": "Additional",
+      "token": "additionalChatRequest",
+      "assetName": "additional_chat_request",
+      "iosAccessor": "Colors.Additional.additionalChatRequest",
+      "value": "#5A0AC7",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/additional/additional_chat_request.colorset/Contents.json",
+      "modes": {
+        "universal": "#5A0AC7"
+      }
+    },
+    {
+      "group": "Additional",
+      "token": "additionalChatTime",
+      "assetName": "additional_chat_time",
+      "iosAccessor": "Colors.Additional.additionalChatTime",
+      "value": "#999EAD",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/additional/additional_chat_time.colorset/Contents.json",
+      "modes": {
+        "universal": "#999EAD"
+      }
+    },
+    {
+      "group": "Additional",
+      "token": "additionalDivider",
+      "assetName": "additional_divider",
+      "iosAccessor": "Colors.Additional.additionalDivider",
+      "value": "rgba(35, 32, 52, 0.16)",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/additional/additional_divider.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(35, 32, 52, 0.16)"
+      }
+    },
+    {
+      "group": "Additional",
+      "token": "additionalError",
+      "assetName": "additional_error",
+      "iosAccessor": "Colors.Additional.additionalError",
+      "value": "#FB0000",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/additional/additional_error.colorset/Contents.json",
+      "modes": {
+        "universal": "#FB0000"
+      }
+    },
+    {
+      "group": "Additional",
+      "token": "additionalLightBox",
+      "assetName": "additional_light_box",
+      "iosAccessor": "Colors.Additional.additionalLightBox",
+      "value": "rgba(26, 26, 26, 0.56)",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/additional/additional_light_box.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(26, 26, 26, 0.56)"
+      }
+    },
+    {
+      "group": "Additional",
+      "token": "additionalLightBoxWhite",
+      "assetName": "additional_light_box_white",
+      "iosAccessor": "Colors.Additional.additionalLightBoxWhite",
+      "value": "rgba(255, 255, 255, 0.32)",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/additional/additional_light_box_white.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.32)"
+      }
+    },
+    {
+      "group": "Additional",
+      "token": "additionalTripsPlSeoul",
+      "assetName": "additional_trips_pl_seoul",
+      "iosAccessor": "Colors.Additional.additionalTripsPlSeoul",
+      "value": "#F85EBA",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/additional/additional_trips_pl_seoul.colorset/Contents.json",
+      "modes": {
+        "universal": "#F85EBA"
+      }
+    },
+    {
+      "group": "Background",
+      "token": "backgroundAlpha60",
+      "assetName": "background_alpha60",
+      "iosAccessor": "Colors.Background.backgroundAlpha60",
+      "value": "rgba(0, 0, 0, 0.6)",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/background/background_alpha60.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(0, 0, 0, 0.6)"
+      }
+    },
+    {
+      "group": "Background",
+      "token": "backgroundButtonWithTransparency",
+      "assetName": "background_button_with_transparency",
+      "iosAccessor": "Colors.Background.backgroundButtonWithTransparency",
+      "value": "rgba(255, 255, 255, 0.88)",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/background/background_button_with_transparency.colorset/Contents.json",
+      "modes": {
+        "universal": "rgba(255, 255, 255, 0.88)"
+      }
+    },
+    {
+      "group": "Background",
+      "token": "backgroundChatItem",
+      "assetName": "background_chat_item",
+      "iosAccessor": "Colors.Background.backgroundChatItem",
+      "value": "#FAFAFA",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/background/background_chat_item.colorset/Contents.json",
+      "modes": {
+        "universal": "#FAFAFA"
+      }
+    },
+    {
+      "group": "Background",
+      "token": "backgroundMainWhite",
+      "assetName": "background_main_white",
+      "iosAccessor": "Colors.Background.backgroundMainWhite",
+      "value": "#FFFFFF",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/background/background_main_white.colorset/Contents.json",
+      "modes": {
+        "universal": "#FFFFFF"
+      }
+    },
+    {
+      "group": "Background",
+      "token": "backgroundPurple",
+      "assetName": "background_purple",
+      "iosAccessor": "Colors.Background.backgroundPurple",
+      "value": "#5C29A4",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/background/background_purple.colorset/Contents.json",
+      "modes": {
+        "universal": "#5C29A4"
+      }
+    },
+    {
+      "group": "Content",
+      "token": "content90",
+      "assetName": "content_90",
+      "iosAccessor": "Colors.Content.content90",
+      "value": "#33334C",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/content/content_90.colorset/Contents.json",
+      "modes": {
+        "universal": "#33334C"
+      }
+    },
+    {
+      "group": "Content",
+      "token": "contentBlack",
+      "assetName": "content_black",
+      "iosAccessor": "Colors.Content.contentBlack",
+      "value": "#1D1933",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/content/content_black.colorset/Contents.json",
+      "modes": {
+        "universal": "#1D1933"
+      }
+    },
+    {
+      "group": "Content",
+      "token": "contentGray",
+      "assetName": "content_gray",
+      "iosAccessor": "Colors.Content.contentGray",
+      "value": "#ECECEC",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/content/content_gray.colorset/Contents.json",
+      "modes": {
+        "universal": "#ECECEC"
+      }
+    },
+    {
+      "group": "Content",
+      "token": "contentLight",
+      "assetName": "content_light",
+      "iosAccessor": "Colors.Content.contentLight",
+      "value": "#FFFFFF",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/content/content_light.colorset/Contents.json",
+      "modes": {
+        "universal": "#FFFFFF"
+      }
+    },
+    {
+      "group": "Content",
+      "token": "contentPrim",
+      "assetName": "content_prim",
+      "iosAccessor": "Colors.Content.contentPrim",
+      "value": "#140A29",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/content/content_prim.colorset/Contents.json",
+      "modes": {
+        "universal": "#140A29"
+      }
+    },
+    {
+      "group": "Locker",
+      "token": "additionalDescription",
+      "assetName": "additional_description",
+      "iosAccessor": "Colors.Locker.additionalDescription",
+      "value": "#565B6B",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/locker/additional_description.colorset/Contents.json",
+      "modes": {
+        "universal": "#565B6B"
+      }
+    },
+    {
+      "group": "Locker",
+      "token": "btnGradientEnd",
+      "assetName": "btn_gradient_end",
+      "iosAccessor": "Colors.Locker.btnGradientEnd",
+      "value": "#5A31FF",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/locker/btn_gradient_end.colorset/Contents.json",
+      "modes": {
+        "universal": "#5A31FF"
+      }
+    },
+    {
+      "group": "Locker",
+      "token": "btnGradientStart",
+      "assetName": "btn_gradient_start",
+      "iosAccessor": "Colors.Locker.btnGradientStart",
+      "value": "#D95EF8",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/locker/btn_gradient_start.colorset/Contents.json",
+      "modes": {
+        "universal": "#D95EF8"
+      }
+    },
+    {
+      "group": "Locker",
+      "token": "titleGoodExample",
+      "assetName": "title_good_example",
+      "iosAccessor": "Colors.Locker.titleGoodExample",
+      "value": "#73E061",
+      "valueStatus": "resolved-from-xcassets",
+      "source": "design/assets/reference/ios-source/toplive-ios-dev/Packages/PresentationData/Sources/PresentationData/Colors.xcassets/locker/title_good_example.colorset/Contents.json",
+      "modes": {
+        "universal": "#73E061"
+      }
+    }
+  ],
+  "resolution": {
+    "updated": 142,
+    "missing": 0,
+    "colorSetsFound": 142,
+    "generatedAt": "2026-05-07T09:24:59.720Z"
+  }
+}
